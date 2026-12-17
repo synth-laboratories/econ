@@ -285,7 +285,9 @@ class Validator:
         self.require(author in ("human", "ai-assisted", "model-generated"), "Invalid authorship")
         if author == "model-generated":
             if "credits" not in meta:
-                self.warnings.append("Missing model design and compute credits on legacy submission")
+                self.warnings.append(
+                    "Missing model design and compute credits on legacy submission"
+                )
             for field in ("author", "authors", "byline", "solution_credit"):
                 self.require(not meta.get(field), "AI-generated solutions have no byline")
         if "credits" in meta:
@@ -293,8 +295,10 @@ class Validator:
             self.require(
                 isinstance(credits, dict)
                 and set(credits) == {"model_design", "compute"}
-                and all(strings(names) and all("{{TODO" not in n for n in names)
-                        for names in credits.values()),
+                and all(
+                    strings(names) and all("{{TODO" not in n for n in names)
+                    for names in credits.values()
+                ),
                 "Credits must list only model design and compute suppliers",
             )
         self.require(type(meta.get("lean")) is bool, "lean must be a boolean")

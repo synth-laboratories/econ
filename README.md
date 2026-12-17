@@ -14,7 +14,7 @@ Lean checks the formal propositions. Assessing their correspondence to the econo
 
 Each directory contains a short explanation, manuscript, formalization, review and provenance manifest. Begin with the [FE094 summary](solutions/FE94/v1/summary.md), [FE188 summary](solutions/FE188/v1/summary.md) or [FE189 paper](solutions/FE189/v1/paper.pdf).
 
-[Verification and replay](VERIFICATION.md) · [Corrections and prior work](CONTRIBUTING.md)
+[Style guides](standards/README.md) · [Local checks](CONTRIBUTING.md#local-checks) · [Verification and replay](VERIFICATION.md) · [Corrections and prior work](CONTRIBUTING.md)
 
 ## Original questions
 
