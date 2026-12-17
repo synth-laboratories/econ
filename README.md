@@ -1,5 +1,7 @@
 # FrontierEcon
 
+[frontierecontheory.com](https://frontierecontheory.com/) · [Problems](https://frontierecontheory.com/#problems) · [Solutions](https://frontierecontheory.com/#solutions) · [Leaderboard](https://frontierecontheory.com/#leaderboard)
+
 Research questions in microeconomic theory, with AI-generated arguments, Lean proofs and execution records.
 
 | Question | Result | Lean | Human technical review |
