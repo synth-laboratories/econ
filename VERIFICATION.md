@@ -1,0 +1,26 @@
+# Verification and replay
+
+On 17 December 2026 all three distributed Lean sources were checked offline using Lean 4.36.0 and Mathlib revision `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. Each compiled successfully and reported exactly `propext`, `Classical.choice` and `Quot.sound` for `resolution`. Each version's SHA256SUMS inventory binds the source and exported evidence.
+
+The checks used a prepopulated Lake project. With Elan, Python 3.11+ and access to the pinned dependencies, the corresponding source checks from this repository are
+
+```sh
+set -e
+for id in FE94 FE188 FE189; do
+  python3 -B validate.py --json "solutions/$id/v1"
+  (
+    cd "solutions/$id/v1/lean"
+    lake update
+    lake exe cache get
+    if test -f Model.lean; then lake build Model; fi
+    lake env lean Solution.lean
+  )
+done
+python3 -B -m unittest discover -s tests -p test_fe189.py
+```
+
+The validator checks structure and digests. The FE189 replay test reconstructs checkpoints from saved outputs. Neither calls a model. Fresh model sampling can differ.
+
+## Execution records
+
+The ZIPs preserve production prompts, follow-ups, outputs and available runner evidence, including unsuccessful attempts. The provenance manifests describe coverage and sampler limitations. Runner thread identifiers are replaced by a redaction marker. FE094 also omits opaque request key fields. ZIP digests refer to the exported archives. Historical receipts may retain original event-stream hashes. The research drafts and historical prompts preserve their original editorial context. Publication status is given in the [index](README.md).

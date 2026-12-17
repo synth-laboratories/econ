@@ -1,0 +1,6 @@
+{
+  "schema": "synth.econ.lean-environment.v1",
+  "image": "local/frontierecon-comparator@sha256:2fdf68e4f0d5d7e194877c67a281a515979c876b9ece20b6420c5539de7206fe",
+  "lean": "4.36.0",
+  "comparator": "Lake Comparator with isolated exports"
+}
