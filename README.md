@@ -11,6 +11,8 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 | [FE189 · Learning on fixed networks](solutions/FE189/v1/) | One fixed network admits at least three distinct stationary linear Bayesian equilibria. | [Checked](solutions/FE189/v1/lean/Solution.lean) | Pending |
 | [FE196 · Competitive persuasion](solutions/FE196/v1/) · [Binary-state proof and ties](solutions/FE196/v2/) | With a unique collusive optimum, Blackwell-connectedness is unnecessary for the pure-equilibrium guarantee under expected posterior payoffs. | [Checked](solutions/FE196/v1/lean/Solution.lean) | Pending |
 | [FE200 · Evacuation time](solutions/FE200/v1/) | Faster entry can delay completion at equilibrium. Alternative counterexample to a previously refuted conjecture. | [Checked](solutions/FE200/v1/lean/Solution.lean) | Pending |
+| [FE171 · Polynomial menus](solutions/FE171/v1/) | For fixed accuracy, polynomially many offers suffice for one additive buyer with independent values and one purchase. | [Checked](solutions/FE171/v1/lean/Solution.lean) | Pending |
+| [FE190 · Sequential auctions](solutions/FE190/v1/) | With equal values and real bids, weak dominance precludes exact VCG payments even for one good. | [Checked](solutions/FE190/v1/lean/Solution.lean) | Pending |
 
 Lean checks the formal propositions. Assessing their correspondence to the economic questions requires separate review. The scope reports are model reviews. No claim of priority is made.
 
