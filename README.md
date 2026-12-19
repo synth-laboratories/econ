@@ -13,6 +13,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 | [FE200 · Evacuation time](solutions/FE200/v1/) | Faster entry can delay completion at equilibrium. Alternative counterexample to a previously refuted conjecture. | [Checked](solutions/FE200/v1/lean/Solution.lean) | Pending |
 | [FE171 · Polynomial menus](solutions/FE171/v1/) | For fixed accuracy, polynomially many offers suffice for one additive buyer with independent values and one purchase. | [Checked](solutions/FE171/v1/lean/Solution.lean) | Pending |
 | [FE190 · Sequential auctions](solutions/FE190/v1/) | With equal values and real bids, weak dominance precludes exact VCG payments even for one good. | [Checked](solutions/FE190/v1/lean/Solution.lean) | Pending |
+| [FE193 · Whole-bundle trading cycles](solutions/FE193/v1/) | Every strategy-proof rule that weakly improves on whole-bundle TTC at all strict separable profiles coincides with it. | [Checked](solutions/FE193/v1/lean/Solution.lean) | Pending |
 
 Lean checks the formal propositions. Assessing their correspondence to the economic questions requires separate review. The scope reports are model reviews. No claim of priority is made.
 

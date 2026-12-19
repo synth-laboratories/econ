@@ -8,11 +8,13 @@ FE200 passed the offline Lean check with the same three standard axioms. The pro
 
 FE171 and FE190 passed the same offline checks. Their axiom reports name `FE171.resolution` and `FE190.resolution`, respectively. The FE190 manuscript separately relates first-round dominance to the source paper’s deletion rule.
 
+FE193 passed the same offline checks for `resolution`. The comparison with Feng’s working paper is separate from the formal proof.
+
 The checks used a prepopulated Lake project. With Elan, Python 3.11+ and access to the pinned dependencies, the corresponding source checks from this repository are
 
 ```sh
 set -e
-for edition in FE94/v1 FE188/v1 FE189/v1 FE196/v1 FE196/v2 FE200/v1 FE171/v1 FE190/v1; do
+for edition in FE94/v1 FE188/v1 FE189/v1 FE196/v1 FE196/v2 FE200/v1 FE171/v1 FE190/v1 FE193/v1; do
   python3 -B validate.py --json "solutions/$edition"
   (
     cd "solutions/$edition/lean"
