@@ -1,0 +1,5 @@
+### Counterfactual: A lower-capacity bypass
+
+Suppose the capacity of $x\to t$ is reduced from $2$ to $1$, while its transit delay remains $40$. All other arc capacities and transit delays remain as in the lesson. Queues are initially empty, deterministic and FIFO, with unlimited storage. Total departure mass is $43$, and the two constant source inflow rates are $24$ and $30$. Travelers continue to minimize their actual arrival times individually.
+
+Which precise step of the five-stage equilibrium construction first fails, if any? Determine whether the bypass activation masses remain valid, derive and verify the equilibrium continuation for each rate, and calculate the exact completion-time difference $C_{30}-C_{24}$. What does this modified construction still establish about completion-time monotonicity?

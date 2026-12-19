@@ -10,6 +10,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 | [FE188 · Negotiation and mediation](solutions/FE188/v1/) | For biases between 1/8 and 1/2, almost surely terminating negotiation cannot attain the mediated optimum in the specified model. | [Checked](solutions/FE188/v1/lean/Solution.lean) | Pending |
 | [FE189 · Learning on fixed networks](solutions/FE189/v1/) | One fixed network admits at least three distinct stationary linear Bayesian equilibria. | [Checked](solutions/FE189/v1/lean/Solution.lean) | Pending |
 | [FE196 · Competitive persuasion](solutions/FE196/v1/) · [Binary-state proof and ties](solutions/FE196/v2/) | With a unique collusive optimum, Blackwell-connectedness is unnecessary for the pure-equilibrium guarantee under expected posterior payoffs. | [Checked](solutions/FE196/v1/lean/Solution.lean) | Pending |
+| [FE200 · Evacuation time](solutions/FE200/v1/) | Faster entry can delay completion at equilibrium. Alternative counterexample to a previously refuted conjecture. | [Checked](solutions/FE200/v1/lean/Solution.lean) | Pending |
 
 Lean checks the formal propositions. Assessing their correspondence to the economic questions requires separate review. The scope reports are model reviews. No claim of priority is made.
 

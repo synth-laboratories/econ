@@ -4,11 +4,13 @@ On 17 December 2026 all three distributed Lean sources were checked offline usin
 
 Both FE196 proofs passed the offline Lean check with the same three standard axioms. Its unique-optimum assumption is explicit.
 
+FE200 passed the offline Lean check with the same three standard axioms. The proof exhibits two equilibria and makes no uniqueness claim.
+
 The checks used a prepopulated Lake project. With Elan, Python 3.11+ and access to the pinned dependencies, the corresponding source checks from this repository are
 
 ```sh
 set -e
-for edition in FE94/v1 FE188/v1 FE189/v1 FE196/v1 FE196/v2; do
+for edition in FE94/v1 FE188/v1 FE189/v1 FE196/v1 FE196/v2 FE200/v1; do
   python3 -B validate.py --json "solutions/$edition"
   (
     cd "solutions/$edition/lean"
