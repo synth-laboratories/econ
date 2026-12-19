@@ -9,6 +9,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 | [FE094 · Revealed preference with an unknown axis](solutions/FE94/v1/) | A consistent dataset need not admit any common single-peaked axis. Replication. | [Checked](solutions/FE94/v1/lean/Solution.lean) | Pending |
 | [FE188 · Negotiation and mediation](solutions/FE188/v1/) | For biases between 1/8 and 1/2, almost surely terminating negotiation cannot attain the mediated optimum in the specified model. | [Checked](solutions/FE188/v1/lean/Solution.lean) | Pending |
 | [FE189 · Learning on fixed networks](solutions/FE189/v1/) | One fixed network admits at least three distinct stationary linear Bayesian equilibria. | [Checked](solutions/FE189/v1/lean/Solution.lean) | Pending |
+| [FE196 · Competitive persuasion](solutions/FE196/v1/) | With a unique collusive optimum, Blackwell-connectedness is unnecessary for the pure-equilibrium guarantee under expected posterior payoffs. | [Checked](solutions/FE196/v1/lean/Solution.lean) | Pending |
 
 Lean checks the formal propositions. Assessing their correspondence to the economic questions requires separate review. The scope reports are model reviews. No claim of priority is made.
 
@@ -20,6 +21,7 @@ Each directory contains a short explanation, manuscript, formalization, review a
 
 ## Original questions
 
+- [Kamenica (2019), p. 266, notes 63 and 65](https://www.kevindorst.com/uploads/8/8/1/7/88177244/kamenica_-_bayesian_persuasion_and_information_design_-_2019.pdf#page=18)
 - [Azrieli and Rehbeck, Marginal Stochastic Choice, footnote 15](https://onlinelibrary.wiley.com/doi/full/10.3982/TE6021)
 - [Goltsman, Hörner, Pavlov and Squintani, Mediation, Arbitration and Negotiation](https://warwick.ac.uk/fac/soc/economics/staff/fsquintani/research/goltsman_horner_pavlov_squintani_jet.pdf#page=14)
 - [Dasaratha, Golub and Hak, Learning from Neighbors about a Changing State](https://bengolub.net/wp-content/uploads/2021/11/LNCS3.pdf#page=11)
