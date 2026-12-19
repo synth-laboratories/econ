@@ -2,16 +2,16 @@
 
 On 17 December 2026 all three distributed Lean sources were checked offline using Lean 4.36.0 and Mathlib revision `fc4f59e577feb1a4956671bc04ac18aaaf8cd842`. Each compiled successfully and reported exactly `propext`, `Classical.choice` and `Quot.sound` for `resolution`. Each version's SHA256SUMS inventory binds the source and exported evidence.
 
-FE196 also passed the offline Lean check with the same three standard axioms. Its unique-optimum assumption is explicit.
+Both FE196 proofs passed the offline Lean check with the same three standard axioms. Its unique-optimum assumption is explicit.
 
 The checks used a prepopulated Lake project. With Elan, Python 3.11+ and access to the pinned dependencies, the corresponding source checks from this repository are
 
 ```sh
 set -e
-for id in FE94 FE188 FE189 FE196; do
-  python3 -B validate.py --json "solutions/$id/v1"
+for edition in FE94/v1 FE188/v1 FE189/v1 FE196/v1 FE196/v2; do
+  python3 -B validate.py --json "solutions/$edition"
   (
-    cd "solutions/$id/v1/lean"
+    cd "solutions/$edition/lean"
     lake update
     lake exe cache get
     if test -f Model.lean; then lake build Model; fi

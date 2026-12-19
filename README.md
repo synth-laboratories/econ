@@ -9,7 +9,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 | [FE094 · Revealed preference with an unknown axis](solutions/FE94/v1/) | A consistent dataset need not admit any common single-peaked axis. Replication. | [Checked](solutions/FE94/v1/lean/Solution.lean) | Pending |
 | [FE188 · Negotiation and mediation](solutions/FE188/v1/) | For biases between 1/8 and 1/2, almost surely terminating negotiation cannot attain the mediated optimum in the specified model. | [Checked](solutions/FE188/v1/lean/Solution.lean) | Pending |
 | [FE189 · Learning on fixed networks](solutions/FE189/v1/) | One fixed network admits at least three distinct stationary linear Bayesian equilibria. | [Checked](solutions/FE189/v1/lean/Solution.lean) | Pending |
-| [FE196 · Competitive persuasion](solutions/FE196/v1/) | With a unique collusive optimum, Blackwell-connectedness is unnecessary for the pure-equilibrium guarantee under expected posterior payoffs. | [Checked](solutions/FE196/v1/lean/Solution.lean) | Pending |
+| [FE196 · Competitive persuasion](solutions/FE196/v1/) · [Binary-state proof and ties](solutions/FE196/v2/) | With a unique collusive optimum, Blackwell-connectedness is unnecessary for the pure-equilibrium guarantee under expected posterior payoffs. | [Checked](solutions/FE196/v1/lean/Solution.lean) | Pending |
 
 Lean checks the formal propositions. Assessing their correspondence to the economic questions requires separate review. The scope reports are model reviews. No claim of priority is made.
 
