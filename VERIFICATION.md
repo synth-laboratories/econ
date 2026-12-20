@@ -14,11 +14,13 @@ FE203 passed the same offline checks for `InventoryRegret.resolution`. The timin
 
 FE216 passed the same offline checks for `Blackwell.resolution`. The theorem covers both normalized and arbitrary-mass comparisons.
 
+FE212 passed the same offline checks for `resolution`. The counterexample excludes both pure and mixed local sources.
+
 The checks used a prepopulated Lake project. With Elan, Python 3.11+ and access to the pinned dependencies, the corresponding source checks from this repository are
 
 ```sh
 set -e
-for edition in FE94/v1 FE188/v1 FE189/v1 FE196/v1 FE196/v2 FE200/v1 FE171/v1 FE190/v1 FE193/v1 FE203/v1 FE216/v1; do
+for edition in FE94/v1 FE188/v1 FE189/v1 FE196/v1 FE196/v2 FE200/v1 FE171/v1 FE190/v1 FE193/v1 FE203/v1 FE216/v1 FE212/v1; do
   python3 -B validate.py --json "solutions/$edition"
   (
     cd "solutions/$edition/lean"
