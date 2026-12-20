@@ -1,0 +1,595 @@
+WARNING: The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested
+/work/Solution.lean:2:0: warning: 
+'Mathlib.Data.Real.Basic' has been deprecated: please replace this import by
+
+import Mathlib.Basic.Real.Basic
+/work/Solution.lean:549:0: warning: automatically included section variable(s) unused in theorem `Persuasion.swapCoord_twice`:
+  [Fintype I]
+  [(i : I) → Fintype (A i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [(i : I) → Fintype (A i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:623:0: warning: automatically included section variable(s) unused in theorem `Persuasion.reads_all`:
+  [DecidableEq I]
+  [(i : I) → Fintype (A i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [(i : I) → Fintype (A i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:627:0: warning: automatically included section variable(s) unused in theorem `Persuasion.Reads.pinned`:
+  [Fintype I]
+  [(i : I) → Fintype (A i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [(i : I) → Fintype (A i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:650:0: warning: automatically included section variable(s) unused in theorem `Persuasion.replace_le`:
+  [Fintype I]
+  [(i : I) → Fintype (A i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [(i : I) → Fintype (A i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:736:0: warning: automatically included section variable(s) unused in theorem `Persuasion.Diminishing.pinned`:
+  [Fintype I]
+  [(i : I) → Fintype (A i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [(i : I) → Fintype (A i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:826:0: warning: automatically included section variable(s) unused in theorem `Persuasion.pin_tail_bound`:
+  [(i : I) → LinearOrder (A i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(i : I) → LinearOrder (A i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:866:8: warning: Unused tactic linter: `change v < g y` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Solution.lean:958:0: warning: automatically included section variable(s) unused in theorem `Persuasion.gain_shortfall_up`:
+  [Fintype I]
+  [(i : I) → Fintype (A i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [(i : I) → Fintype (A i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:1058:20: warning: Variable name `x` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _x
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/work/Solution.lean:1145:51: warning: Variable name `z` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _z
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/work/Solution.lean:1163:0: warning: automatically included section variable(s) unused in theorem `Persuasion.pin_smooth_comm`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:1278:0: warning: automatically included section variable(s) unused in theorem `Persuasion.gridMean_update`:
+  [(i : I) → Fintype (A i)]
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(i : I) → Fintype (A i)] [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:1299:0: warning: automatically included section variable(s) unused in theorem `Persuasion.gridMean_smooth`:
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:1305:0: warning: automatically included section variable(s) unused in theorem `Persuasion.gridMean_rowPart`:
+  [DecidableEq J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:1496:0: warning: automatically included section variable(s) unused in theorem `Persuasion.reads_coordSum`:
+  [Fintype I]
+  [DecidableEq I]
+  [(i : I) → Fintype (A i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [(i : I) → Fintype (A i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:1500:0: warning: automatically included section variable(s) unused in theorem `Persuasion.reads_diagSum`:
+  [Fintype I]
+  [DecidableEq I]
+  [(i : I) → Fintype (A i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [(i : I) → Fintype (A i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:1689:0: warning: Definition `Persuasion.sampleOrderCore` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+/work/Solution.lean:1719:0: warning: Definition `Persuasion.sampleOrder` of class type is semireducible. Most type class instances should be instance-reducible, so consider marking this
+definition with `@[instance_reducible]`. If it is intentionally semireducible, this warning can be disabled with `set_option warn.classDefReducibility false`.
+/work/Solution.lean:1770:0: warning: automatically included section variable(s) unused in theorem `Persuasion.gridMean_monotone`:
+  [(i : I) → Fintype (A i)]
+  [LinearOrder J]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [(i : I) → Fintype (A i)] [LinearOrder J] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:2306:6: warning: Unused tactic linter: `change
+  t ^ 2 * tail (prior μ) (halfShift f d) v ≤
+    (t ^ 2 / 4) * tail (prior μ) f v + 4 * conditionalCount μ f v η` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Solution.lean:2463:36: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Solution.lean:2463:36: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/work/Solution.lean:2481:0: warning: automatically included section variable(s) unused in theorem `Persuasion.prepare_offers`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:2540:8: warning: Unused tactic linter: `change β * a i z + (μ i).avg (fun y => β * b i y) ≤ 1` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Solution.lean:2701:11: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Solution.lean:2701:15: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Solution.lean:2701:15: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/work/Solution.lean:2765:0: warning: automatically included section variable(s) unused in theorem `Persuasion.announce_self`:
+  [Fintype I]
+  [(i : I) → Fintype (A i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [(i : I) → Fintype (A i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:2770:0: warning: automatically included section variable(s) unused in theorem `Persuasion.announce_other`:
+  [Fintype I]
+  [(i : I) → Fintype (A i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [(i : I) → Fintype (A i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:2820:0: warning: automatically included section variable(s) unused in theorem `Persuasion.all_equal_flags`:
+  [DecidableEq I]
+  [(i : I) → Fintype (A i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [(i : I) → Fintype (A i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:2919:41: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Solution.lean:2919:41: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/work/Solution.lean:3325:0: warning: automatically included section variable(s) unused in theorem `Persuasion.Tilt.mass_outside`:
+  [Fintype X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:3372:25: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/work/Solution.lean:3384:16: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/work/Solution.lean:3461:34: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Solution.lean:3461:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/work/Solution.lean:3567:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/work/Solution.lean:3916:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/work/Solution.lean:4012:17: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+/work/Solution.lean:4080:0: warning: automatically included section variable(s) unused in theorem `Persuasion.misses_nonneg`:
+  [DecidableEq I]
+  [(i : I) → Fintype (B i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [(i : I) → Fintype (B i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:4081:45: warning: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+/work/Solution.lean:4083:0: warning: automatically included section variable(s) unused in theorem `Persuasion.gridPoint_mono`:
+  [Fintype I]
+  [DecidableEq I]
+  [(i : I) → Fintype (B i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] [(i : I) → Fintype (B i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:4100:0: warning: automatically included section variable(s) unused in theorem `Persuasion.rounded_diminishing`:
+  [DecidableEq I]
+  [(i : I) → Fintype (B i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [(i : I) → Fintype (B i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:4136:0: warning: automatically included section variable(s) unused in theorem `Persuasion.grid_safe`:
+  [DecidableEq I]
+  [(i : I) → Fintype (B i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [(i : I) → Fintype (B i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:4150:0: warning: automatically included section variable(s) unused in theorem `Persuasion.rounded_keeps`:
+  [DecidableEq I]
+  [(i : I) → Fintype (B i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] [(i : I) → Fintype (B i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:4271:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/work/Solution.lean:4272:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/work/Solution.lean:4418:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/work/Solution.lean:4447:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/work/Solution.lean:4449:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/work/Solution.lean:4468:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/work/Solution.lean:4510:0: warning: automatically included section variable(s) unused in theorem `Persuasion.MeasuredCertificate.integrable_weight`:
+  [MeasureTheory.IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasureTheory.IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:4519:0: warning: automatically included section variable(s) unused in theorem `Persuasion.MeasuredCertificate.payoff_le`:
+  [MeasureTheory.IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasureTheory.IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:4586:42: warning: This simp argument is unused:
+  Set.indicator
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [a, hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/work/Solution.lean:4708:0: warning: automatically included section variable(s) unused in theorem `Persuasion.runningLower_ge`:
+  [MeasurableSpace X]
+  [Preorder X]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasurableSpace X] [Preorder X] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:4861:37: warning: This simp argument is unused:
+  Set.indicator
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H, hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/work/Solution.lean:4863:37: warning: This simp argument is unused:
+  Set.indicator
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H, hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/work/Solution.lean:4868:15: warning: This simp argument is unused:
+  Set.indicator
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H, hx, hy]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/work/Solution.lean:4869:39: warning: This simp argument is unused:
+  Set.indicator
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H, hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/work/Solution.lean:4896:36: warning: This simp argument is unused:
+  Set.indicator
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [H, hnot]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/work/Solution.lean:4958:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+/work/Solution.lean:4952:0: warning: automatically included section variable(s) unused in theorem `Persuasion.product_cone_measurable`:
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:5201:8: warning: `measurable_pi_lambda` has been deprecated: Use `Measurable.of_eval` instead
+
+Hint: Replace the deprecated name:
+  m̵e̵a̵s̵u̵r̵a̵b̵l̵e̵_̵p̵i̵_̵l̵a̵m̵b̵d̵a̵M̲e̲a̲s̲u̲r̲a̲b̲l̲e̲.̲o̲f̲_̲e̲v̲a̲l̲
+/work/Solution.lean:5200:0: warning: automatically included section variable(s) unused in theorem `Persuasion.measurable_refreshOne`:
+  [Fintype I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:5282:0: warning: automatically included section variable(s) unused in theorem `Persuasion.comparison_cuts`:
+  [Fintype I]
+  [DecidableEq I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype I] [DecidableEq I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:5294:15: warning: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+
+Hint: Replace the deprecated name:
+  S̵e̵t̵.̵m̵e̵m̵_̵s̵e̵t̵O̵f̵_̵e̵q̵S̲e̲t̲.̲m̲e̲m̲_̲o̲f̲P̲r̲e̲d̲_̲e̲q̲
+/work/Solution.lean:5501:17: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Solution.lean:5502:55: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Solution.lean:5501:17: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/work/Solution.lean:5502:55: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/work/Solution.lean:5588:0: warning: automatically included section variable(s) unused in theorem `Persuasion.Crossing.unique_flags`:
+  [LinearOrder I]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [LinearOrder I] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:5776:0: warning: automatically included section variable(s) unused in theorem `Persuasion.Crossing.PosteriorMeans.right_measurable`:
+  [MeasureTheory.IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasureTheory.IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:5787:0: warning: automatically included section variable(s) unused in theorem `Persuasion.Crossing.PosteriorMeans.left_measurable`:
+  [MeasureTheory.IsProbabilityMeasure P]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [MeasureTheory.IsProbabilityMeasure P] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:6087:6: warning: `MeasureTheory.Measure.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  M̵e̵a̵s̵u̵r̵e̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+/work/Solution.lean:6174:8: warning: `dif_pos` has been deprecated: Use `dite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  d̵i̵f̵_̵p̵o̵s̵d̲i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/work/Solution.lean:6287:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/work/Solution.lean:6288:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/work/Solution.lean:6297:4: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/work/Solution.lean:6400:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/work/Solution.lean:6401:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/work/Solution.lean:6402:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/work/Solution.lean:6403:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/work/Solution.lean:6534:15: warning: This simp argument is unused:
+  Set.indicator
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [u, hx]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/work/Solution.lean:6590:12: warning: `MeasureTheory.Measure.add_apply` has been deprecated: Use `add_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.add_apply` to `add_apply x`).
+
+Hint: Replace the deprecated name:
+  M̵e̵a̵s̵u̵r̵e̵.̵a̵d̵d̵_̵a̵p̵p̵l̵y̵a̲d̲d̲_̲a̲p̲p̲l̲y̲
+/work/Solution.lean:6583:8: warning: Unused tactic linter: `exact (Measure.singularPart_add_rnDeriv K R).symm` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Solution.lean:6587:8: warning: Unused tactic linter: `exact Measure.singularPart_mutuallySingular K R` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Solution.lean:6583:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/work/Solution.lean:6587:8: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/work/Solution.lean:6695:13: warning: `MeasureTheory.Measure.smul_apply` has been deprecated: Use `smul_apply` instead
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.smul_apply` to `smul_apply x`).
+
+Hint: Replace the deprecated name:
+  M̵e̵a̵s̵u̵r̵e̵.̵s̵m̵u̵l̵_̵a̵p̵p̵l̵y̵s̲m̲u̲l̲_̲a̲p̲p̲l̲y̲
+/work/Solution.lean:6724:0: warning: automatically included section variable(s) unused in theorem `Persuasion.Signal.dominated`:
+  [∀ (i : I), MeasureTheory.IsProbabilityMeasure (K i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [∀ (i : I), MeasureTheory.IsProbabilityMeasure (K i)] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+/work/Solution.lean:6805:19: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/work/Solution.lean:6909:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+/work/Solution.lean:7102:15: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/work/Solution.lean:7106:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/work/Solution.lean:7108:10: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/work/Solution.lean:7112:10: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/work/Solution.lean:7159:15: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/work/Solution.lean:7162:17: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/work/Solution.lean:7164:17: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/work/Solution.lean:7166:12: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/work/Solution.lean:7170:12: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/work/Solution.lean:7423:26: warning: This simp argument is unused:
+  nsmul_eq_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [reverseDie_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+/work/Solution.lean:7745:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'resolution' depends on axioms: [propext, Classical.choice, Quot.sound]

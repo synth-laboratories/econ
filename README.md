@@ -18,6 +18,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 | [FE216 · Blackwell experiments](solutions/FE216/v1/) | Pairwise support and distinctness tests characterize power universality for all compatible finite support constraints. | [Checked](solutions/FE216/v1/lean/Solution.lean) | Pending |
 | [FE212 · Replicator dynamics](solutions/FE212/v1/) | A five-player game has nonattracting sink content with no pure or mixed local source. | [Checked](solutions/FE212/v1/lean/Solution.lean) | Pending |
 | [FE201 · Gains from trade](solutions/FE201/v1/) | Common buyer and seller prices preserve both Result I approximation rates. | [Checked](solutions/FE201/v1/lean/Solution.lean) | Pending |
+| [FE107 · Persuasion with diminishing returns](solutions/FE107/v1/) | Independent ordered sources admit a quartic guarantee with unrestricted local messages. | [Checked](solutions/FE107/v1/lean/Solution.lean) | Pending |
 
 Lean checks the formal propositions. Assessing their correspondence to the economic questions requires separate review. The scope reports are model reviews. No claim of priority is made.
 
