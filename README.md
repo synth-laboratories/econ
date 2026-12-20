@@ -22,6 +22,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 | [FE073 · Restricted games](solutions/FE73/v1/) | With anonymity and a fixed population, Nash or common-precision logit restrictions survive on each domain. | [Checked](solutions/FE73/v1/lean/Solution.lean) | Pending |
 | [FE142 · Welfare under matching constraints](solutions/FE142/v1/) | Downward-closed matching restrictions preserve the sharp bilateral welfare guarantee for buyers with monotone hazard rates. | [Checked](solutions/FE142/v1/lean/Solution.lean) | Pending |
 | [FE220 · Regret matching+](solutions/FE220/v1/) | A fixed potential game attains square-root regret when the initial profile may depend on the horizon. | [Checked](solutions/FE220/v1/lean/Solution.lean) | Pending |
+| [FE224 · Inclusive posted prices](solutions/FE224/v1/) | With two bidders, three signal ranges yield revenue 451/90 against an inclusive price of 5. | [Checked](solutions/FE224/v1/lean/Solution.lean) | Pending |
 
 Lean checks the formal propositions. Assessing their correspondence to the economic questions requires separate review. The scope reports are model reviews. No claim of priority is made.
 
