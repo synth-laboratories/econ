@@ -1,0 +1,3 @@
+Keep the same 14-player game, simultaneous RM+ update rules, and initial probabilities $(y,w,s,z)=(0,1,e,0)$. Change only $Z$'s initial clipped regret vector to $r_Z^0=(1/e,0)$ in unscaled payoff units, where $0<e<1$. All other initial clipped regrets and all signed cumulative regrets remain zero.
+
+For each fixed finite horizon $T\geq5$, as $e\to0^+$, which precise steps of the cycle induction and signed-regret growth argument survive or break? What can the original finite-prefix continuity argument still establish about $Z$'s external regret, unilateral improvement, and the existence of a uniform bound depending exclusively on $M=28$?
