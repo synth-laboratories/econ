@@ -1,0 +1,5 @@
+Suppose the five buyer values are perfectly correlated, $b_1=\cdots=b_5=B$, where $B\sim U[0,1]$. Seller costs remain mutually independent $U[0,1]$ variables independent of $B$. Feasibility is unit demand, all prices are $1/2$, and each item is independently retained with probability $\delta a_i$, where $\delta=1/2$ and $a_i=2/3$. Retention is independent of all types. An item is active if retained and its price crosses.
+
+Take as given $K=2$, $z_i=1/6$, $h_i(1/2)=1/4$, and $\mathbb E[X_i]\le8K\,a_i g_i(1/2)$ for every item. Use the original unit-demand menu before retention and welfare-minimizing buyer tie-breaking.
+
+Which precise step in Stage 5 breaks or survives under this dependence? Determine the exact coefficient $c$ for which expected welfare contributed by items with no active rivals equals $c\delta\sum_i a_i g_i(1/2)$. What deterministic submenu approximation to the original $W^*$ is still established by this argument, and does ex-post strong budget balance survive?

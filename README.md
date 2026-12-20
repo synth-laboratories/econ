@@ -17,6 +17,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 | [FE203 · Pricing regret](solutions/FE203/v1/) | In Model 1, increasing inventory from 16 to 17 can lower minimax regret from 5 to 4. | [Checked](solutions/FE203/v1/lean/Solution.lean) | Pending |
 | [FE216 · Blackwell experiments](solutions/FE216/v1/) | Pairwise support and distinctness tests characterize power universality for all compatible finite support constraints. | [Checked](solutions/FE216/v1/lean/Solution.lean) | Pending |
 | [FE212 · Replicator dynamics](solutions/FE212/v1/) | A five-player game has nonattracting sink content with no pure or mixed local source. | [Checked](solutions/FE212/v1/lean/Solution.lean) | Pending |
+| [FE201 · Gains from trade](solutions/FE201/v1/) | Common buyer and seller prices preserve both Result I approximation rates. | [Checked](solutions/FE201/v1/lean/Solution.lean) | Pending |
 
 Lean checks the formal propositions. Assessing their correspondence to the economic questions requires separate review. The scope reports are model reviews. No claim of priority is made.
 
