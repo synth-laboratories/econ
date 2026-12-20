@@ -22,11 +22,13 @@ FE107 passed the same offline checks for `resolution`. A second run with `-Dpp.f
 
 FE073 passed the same offline checks for `resolution` on symmetric games, zero-sum games and their intersection. Its archive directory is `FE73`.
 
+FE142 passed the same offline checks for `resolution`. The formal result transfers the bilateral guarantee without assuming a decimal value.
+
 The checks used a prepopulated Lake project. With Elan, Python 3.11+ and access to the pinned dependencies, the corresponding source checks from this repository are
 
 ```sh
 set -e
-for edition in FE94/v1 FE188/v1 FE189/v1 FE196/v1 FE196/v2 FE200/v1 FE171/v1 FE190/v1 FE193/v1 FE203/v1 FE216/v1 FE212/v1 FE201/v1 FE107/v1 FE73/v1; do
+for edition in FE94/v1 FE188/v1 FE189/v1 FE196/v1 FE196/v2 FE200/v1 FE171/v1 FE190/v1 FE193/v1 FE203/v1 FE216/v1 FE212/v1 FE201/v1 FE107/v1 FE73/v1 FE142/v1; do
   python3 -B validate.py --json "solutions/$edition"
   (
     cd "solutions/$edition/lean"

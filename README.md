@@ -20,6 +20,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 | [FE201 · Gains from trade](solutions/FE201/v1/) | Common buyer and seller prices preserve both Result I approximation rates. | [Checked](solutions/FE201/v1/lean/Solution.lean) | Pending |
 | [FE107 · Persuasion with diminishing returns](solutions/FE107/v1/) | Independent ordered sources admit a quartic guarantee with unrestricted local messages. | [Checked](solutions/FE107/v1/lean/Solution.lean) | Pending |
 | [FE073 · Restricted games](solutions/FE73/v1/) | With anonymity and a fixed population, Nash or common-precision logit restrictions survive on each domain. | [Checked](solutions/FE73/v1/lean/Solution.lean) | Pending |
+| [FE142 · Welfare under matching constraints](solutions/FE142/v1/) | Downward-closed matching restrictions preserve the sharp bilateral welfare guarantee for buyers with monotone hazard rates. | [Checked](solutions/FE142/v1/lean/Solution.lean) | Pending |
 
 Lean checks the formal propositions. Assessing their correspondence to the economic questions requires separate review. The scope reports are model reviews. No claim of priority is made.
 
