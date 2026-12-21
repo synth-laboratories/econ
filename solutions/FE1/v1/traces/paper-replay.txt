@@ -1,0 +1,2 @@
+Lean 4.36.0, offline replay with Solution.olean built from the submitted source.
+'FE001.paper_resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
