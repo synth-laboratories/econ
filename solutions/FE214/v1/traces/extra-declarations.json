@@ -1,0 +1,20 @@
+{
+  "problem": "FE214",
+  "source": "877690f64260218b95c08646b855e0afe0dc7d9458159a1eda944540881a534e",
+  "extra": "\n#check FE214.BitMachine.all_sizes_bit_complexity\n#print axioms FE214.BitMachine.all_sizes_bit_complexity\n",
+  "combined": "2c983d7493a0bf96ff3118cd8d1ef2658fe100687b59bd167886d81394075c8b",
+  "runner": "58f463578c9dbba027d2fabf2a2d90542d2b9b2e1256785886d5eaeca230bdf6",
+  "compiler_runner": "e42651a23f94cf96f43b01a08aac41771f37484ecb0f79cc27240ac7ee9edec3",
+  "started": 1797891652.207417,
+  "elapsed": 67.27,
+  "log": "a6957433fb4f3ea59b6f407239c1cebadd83a56d2836452ef590f96b304c259a",
+  "image": "python@sha256:1475c4f5b6bcb7d35e57661d6f5d7429ec4041275633c15f2b49350ac898276d",
+  "declarations": {
+    "resolution": true,
+    "FE214.BitMachine.all_sizes_bit_complexity": true
+  },
+  "exit": 0,
+  "pass": true,
+  "original_compiled_only": 1,
+  "published": false
+}

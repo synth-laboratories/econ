@@ -1,0 +1,21 @@
+{
+  "problem": "FE178",
+  "source": "75d7119981069d282fffac224084d24dea12e8b4a9e5d4bf642ab5852d4fc0ae",
+  "extra": "\n#check SocialLearning.fixed_accuracy_iff\n#print axioms SocialLearning.fixed_accuracy_iff\n\n#check SocialLearning.Construction.sharp_family\n#print axioms SocialLearning.Construction.sharp_family\n",
+  "combined": "e0f01afeecd8618325a9a2adb752fa123129b729d2ac7ad42ea02b3e73ea3ed9",
+  "runner": "58f463578c9dbba027d2fabf2a2d90542d2b9b2e1256785886d5eaeca230bdf6",
+  "compiler_runner": "e42651a23f94cf96f43b01a08aac41771f37484ecb0f79cc27240ac7ee9edec3",
+  "started": 1797891569.183412,
+  "elapsed": 82.6,
+  "log": "db57c90dfe145e3acd7a41783b61d778daf49bbe7302ce7ba07d549bb2c7803e",
+  "image": "python@sha256:1475c4f5b6bcb7d35e57661d6f5d7429ec4041275633c15f2b49350ac898276d",
+  "declarations": {
+    "resolution": true,
+    "SocialLearning.fixed_accuracy_iff": true,
+    "SocialLearning.Construction.sharp_family": true
+  },
+  "exit": 0,
+  "pass": true,
+  "original_compiled_only": 0,
+  "published": false
+}

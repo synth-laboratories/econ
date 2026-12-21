@@ -1,0 +1,106 @@
+/work/Attempt.lean:11992:18: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Attempt.lean:11992:18: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/work/Attempt.lean:12874:34: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Attempt.lean:12879:34: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Attempt.lean:12874:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/work/Attempt.lean:12879:34: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/work/Attempt.lean:13096:28: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/work/Attempt.lean:13100:28: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/work/Attempt.lean:13100:56: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/work/Attempt.lean:13108:28: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/work/Attempt.lean:13111:28: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+/work/Attempt.lean:13111:56: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+/work/Attempt.lean:13551:20: warning: Unused tactic linter: `simp` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Attempt.lean:13551:20: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/work/Attempt.lean:14100:86: warning: Unused tactic linter: `norm_num` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Attempt.lean:14106:37: warning: Unused tactic linter: `exact le_rfl` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Attempt.lean:14100:86: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/work/Attempt.lean:14414:2: warning: Unused tactic linter: `change p.w (y - x) * u y = 0` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Attempt.lean:14507:42: warning: Unused tactic linter: `exact hf.integral_prod_right` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Attempt.lean:14522:6: warning: Unused tactic linter: `change p.w z * u (x + z) = 0` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Attempt.lean:14507:42: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/work/Attempt.lean:15476:4: warning: Unused tactic linter: `change
+  0 ≤ M + (∫ t, (∫ x, τ⁻¹ * D (layerIndex τ t) x ∂μ) ∂positiveTime)` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Attempt.lean:15479:4: warning: Unused tactic linter: `change
+  mode = false → M + (∫ t, (∫ x, τ⁻¹ * D (layerIndex τ t) x ∂μ) ∂positiveTime) = 0` does not change the goal.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Attempt.lean:15545:6: warning: Unused tactic linter: `exact
+  aestronglyMeasurable_of_tendsto_ae (atTop : Filter ℕ) (Eventually.of_forall hmeas) hc` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Attempt.lean:15547:6: warning: Unused tactic linter: `exact aestronglyMeasurable_of_tendsto_ae (atTop : Filter ℕ) D hmeas hc` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Attempt.lean:15545:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/work/Attempt.lean:15547:6: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+/work/Attempt.lean:16540:10: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+/work/Attempt.lean:16540:10: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+/work/Attempt.lean:16841:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+'resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+WARNING: The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested

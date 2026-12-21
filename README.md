@@ -6,6 +6,11 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 
 | Question | Result | Lean | Human technical review |
 | --- | --- | --- | --- |
+| [FE207 · Diameter under selfish edge swaps](solutions/FE207/v1/) | No. Ordinary swap equilibrium can exceed every polylogarithmic diameter bound. [Alimi, Bilò, Gawendowicz and Lenzner previously proved unboundedness](https://arxiv.org/pdf/2612.27395#page=4). [Growth estimate](solutions/FE207/v1/review/corollary.md). | [Checked](solutions/FE207/v1/lean/Solution.lean) | Pending |
+| [FE178 · Unanimity with hidden arrival order](solutions/FE178/v1/) | No. Unanimity can be arbitrarily misleading under hidden random order. [Tohya Sugano previously showed a reversal under deterministic order](https://arxiv.org/pdf/2612.21919#page=5). | [Replayed](solutions/FE178/v1/lean/Solution.lean) | Pending |
+| [FE214 · Exact Nash in random win–lose games](solutions/FE214/v1/) | Yes. An exact algorithm has expected polynomial running time at square-root density. [Separate quadratic bound for the specified program](solutions/FE214/v1/review/corollary.md). | [Checked](solutions/FE214/v1/lean/Solution.lean) | Pending |
+| [FE226 · Disagreement in odd populations](solutions/FE226/v1/) | Mixing at most two finite trees attains maximum disagreement. | [Replayed](solutions/FE226/v1/lean/Solution.lean) | Pending |
+| [FE260 · Entropy selection in finite populations](solutions/FE260/v1/) | Under the mean-square bound, only one particle in one dimension guarantees selection. [Earlier selection failures for nonconvex flux by Graber and Mészáros](https://arxiv.org/pdf/2208.10360#page=22). | [Replayed](solutions/FE260/v1/lean/Solution.lean) | Pending |
 | [FE254 · Convex elicitation of tail risk](solutions/FE254/v1/) | Yes. Three coordinates suffice, and two cannot work. | [Checked](solutions/FE254/v1/lean/Solution.lean) | Pending |
 | [FE251 · Optimal aggregation of substitute forecasts](solutions/FE251/v1/) | No. One fixed multiplier attains the best uniform guarantee. | [Checked](solutions/FE251/v1/lean/Solution.lean) | Pending |
 | [FE252 · Fair selection with exact best responses](solutions/FE252/v1/) | No. Different fairness targets compete for one welfare budget. | [Checked](solutions/FE252/v1/lean/Solution.lean) | Pending |

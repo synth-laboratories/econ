@@ -1,0 +1,10 @@
+{
+  "sha256": "75d7119981069d282fffac224084d24dea12e8b4a9e5d4bf642ab5852d4fc0ae",
+  "exit": 0,
+  "checker_sha256": "6c03cf2373f2a8747bdbd75aa11e96271db870531679a8361dc09545ab695dde",
+  "original_compiled_only": 0,
+  "compiler_log": "680ec1141e8f1c37683117156f0e6b0bf5be72b8c147c34a6aa94abdad70a35e",
+  "seconds": 50.2176558971405,
+  "receipt_sha256": "d38460ee51d2f7c1b937d9a6a67756c483b75950eb144129500dff3d29edcddd",
+  "scope": "Separate offline replay. Original Harbor score retained."
+}

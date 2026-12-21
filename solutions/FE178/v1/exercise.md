@@ -1,0 +1,3 @@
+Keep the entire network, signal accuracy $p=2/3$, equal state priors, hidden arrival order, and equilibrium assumptions unchanged. Change only the electorate: before play, select all $n^5$ voters in one fixed block, rather than all $n^{21}$ voters across the network. Let $E'_U$ denote unanimous red decisions among these selected voters. The original individual error bound $O(n^{-6})$ continues to hold uniformly over voters and equilibria.
+
+Which precise step in the five-stage proof breaks or survives under this change, and what can now be established about the limits of $\Pr(E'_U\mid R)$, $\Pr(E'_U\mid B)$, and $\Pr(R\mid E'_U)$ as $n\to\infty$?

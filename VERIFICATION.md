@@ -48,6 +48,8 @@ FE152, FE264, FE266, FE270 and FE271 passed Lean checks. For FE152 the negative 
 
 FE251, FE252, FE254 and FE262 passed Lean checks. FE252 uses the exact best response and allows supports with distinct endpoints. FE262 establishes multiplicity in one fixed game. Neither result answers a different question that imposes a common full support or asks only for existence.
 
+FE207 and FE214 passed their final Harbor checks. The [diameter growth bound](solutions/FE207/v1/review/corollary.md) and [quadratic time estimate](solutions/FE214/v1/review/corollary.md) were checked in separate Lean extensions. FE178, FE226 and FE260 recorded zero on the original verifier. Later offline checks passed on the same source bytes. See the original rewards and replay records for [FE178](solutions/FE178/v1/traces/), [FE226](solutions/FE226/v1/traces/) and [FE260](solutions/FE260/v1/traces/). The original scores stand.
+
 The checks used a prepopulated Lake project. With Elan, Python 3.11+ and access to the pinned dependencies, the corresponding source checks from this repository are
 
 ```sh

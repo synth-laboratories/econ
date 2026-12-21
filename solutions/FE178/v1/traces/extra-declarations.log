@@ -1,0 +1,25 @@
+/work/Attempt.lean:9251:73: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+'resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+SocialLearning.fixed_accuracy_iff (p : ℝ) (hp : 1 / 2 < p) (hp' : p ≤ 1) :
+  (∀ (W : Type) [inst : Fintype W] [inst_1 : DecidableEq W] (G : SocialLearning.Network W)
+      (σ : SocialLearning.Profile W),
+      SocialLearning.IsEquilibrium G p σ →
+        SocialLearning.JointSymmetric G p σ →
+          ∀ (U : Finset W),
+            U.Nonempty →
+              0 <
+                  SocialLearning.agreementMass (SocialLearning.inducedLaw G p σ) U true true +
+                    SocialLearning.agreementMass (SocialLearning.inducedLaw G p σ) U false true →
+                p ≤ SocialLearning.posteriorRed (SocialLearning.inducedLaw G p σ) U) ↔
+    p = 1
+'SocialLearning.fixed_accuracy_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+SocialLearning.Construction.sharp_family (p ε : ℝ) (hp : 1 / 2 < p) (hp' : p < 1) (hε : 0 < ε) :
+  ∃ k₀,
+    ∀ (k : ℕ),
+      k₀ ≤ k →
+        ∃ (hn : 0 < k * 720),
+          SocialLearning.Construction.SharpWitness (SocialLearning.Construction.parameters (k * 720) hn) p ε
+'SocialLearning.Construction.sharp_family' depends on axioms: [propext, Classical.choice, Quot.sound]
+WARNING: The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested

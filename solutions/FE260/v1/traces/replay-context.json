@@ -1,0 +1,14 @@
+{
+  "scope": "Standalone check on the submitted file. Historical grade retained.",
+  "sha256": "c5b3d0903e5abae8c25266b3a40770d620c5f10c210e48acafd7ccd6aab7e4df",
+  "original_compiled_only": 0,
+  "original_timeout_seconds": 95,
+  "timeout_seconds": 300,
+  "seconds": 200.5,
+  "exit": 0,
+  "image": "python@sha256:1475c4f5b6bcb7d35e57661d6f5d7429ec4041275633c15f2b49350ac898276d",
+  "standard_resolution": true,
+  "compiler_log": "98a9d28c72d54d285c825fbb8fb3dcd9bc04eb7b5ba374eaa6d887a1550a406a",
+  "runner": "08cd0b33f97897301a02a0d94fb5e1a1e2804fb12f45d075f391755280964a34",
+  "compiler_runner": "e42651a23f94cf96f43b01a08aac41771f37484ecb0f79cc27240ac7ee9edec3"
+}
