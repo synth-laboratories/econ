@@ -1,0 +1,15 @@
+{
+  "problem": "FE249",
+  "version": "v1",
+  "authorship": "model-generated",
+  "lean": true,
+  "credits": {
+    "model_design": [
+      "OpenAI (GPT-6.3 Astra)"
+    ],
+    "compute": [
+      "OpenAI (inference)",
+      "Synth Laboratories (local compute)"
+    ]
+  }
+}
