@@ -1,0 +1,23 @@
+{
+  "resume-228.lean": {
+    "parent": "pass-2.lean",
+    "sha256": "00408f34ba40f17a2858494e681dc5b800edab0708ce07a608a4fc2202d4f00f"
+  },
+  "resume-228.md": {
+    "parent": "pass-2.md",
+    "sha256": "630f47bccf5bf607315bbd9ae542d13f0cf18abf25d2602504a7e373820dd018"
+  },
+  "resume-228.txt": {
+    "parent": "compiler-2.txt",
+    "sha256": "bd9e9ccd301512ea3ce2b2669820fa3a7256e5e742855638b9fd7fca0cde36f7"
+  },
+  "fallback-228.lean": {
+    "parent": "compiled.lean",
+    "sha256": "00408f34ba40f17a2858494e681dc5b800edab0708ce07a608a4fc2202d4f00f"
+  },
+  "instruction_sha256": "811fc02bab321d2417d4de7bfede8ec54fb5f093265ad7405d7ffda9b7a0c43b",
+  "continuation": "Only incremental editing directions changed in agent instructions. The task and the candidate report are identical.",
+  "compiled": "37706764f7836958c191f94f677711a69609239efa363e80709a98c451c00359",
+  "timeout_retry_prompt": "ec132d90e00553cc1307140694eb7d952e0f989804d1ba6e08a381480b6046b7",
+  "original_failure": "fffdea35371cfecbcebcfe953681617705a86a819d442ff43caab9285e6e1876"
+}
