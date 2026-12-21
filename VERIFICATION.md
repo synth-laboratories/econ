@@ -46,6 +46,8 @@ FE191 passed the final Harbor check on the persistent continuation with the same
 
 FE152, FE264, FE266, FE270 and FE271 passed Lean checks. For FE152 the negative result concerns fixed lists. The positive construction changes the lists. For FE266 global optimality also uses Nutz and Zhang’s Proposition 3.12. For FE271 the game is fixed before the step and the starting point can depend on the step.
 
+FE251, FE252, FE254 and FE262 passed Lean checks. FE252 uses the exact best response and allows supports with distinct endpoints. FE262 establishes multiplicity in one fixed game. Neither result answers a different question that imposes a common full support or asks only for existence.
+
 The checks used a prepopulated Lake project. With Elan, Python 3.11+ and access to the pinned dependencies, the corresponding source checks from this repository are
 
 ```sh

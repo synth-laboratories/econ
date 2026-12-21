@@ -6,6 +6,10 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 
 | Question | Result | Lean | Human technical review |
 | --- | --- | --- | --- |
+| [FE254 · Convex elicitation of tail risk](solutions/FE254/v1/) | Yes. Three coordinates suffice, and two cannot work. | [Checked](solutions/FE254/v1/lean/Solution.lean) | Pending |
+| [FE251 · Optimal aggregation of substitute forecasts](solutions/FE251/v1/) | No. One fixed multiplier attains the best uniform guarantee. | [Checked](solutions/FE251/v1/lean/Solution.lean) | Pending |
+| [FE252 · Fair selection with exact best responses](solutions/FE252/v1/) | No. Different fairness targets compete for one welfare budget. | [Checked](solutions/FE252/v1/lean/Solution.lean) | Pending |
+| [FE262 · Stationary equilibrium at small discounts](solutions/FE262/v1/) | No. Two stationary distributions persist at arbitrarily small discounts. | [Checked](solutions/FE262/v1/lean/Solution.lean) | Pending |
 | [FE271 · Extragradient in ratio games](solutions/FE271/v1/) | No. One game defeats every positive common step size. | [Checked](solutions/FE271/v1/lean/Solution.lean) | Pending |
 | [FE270 · Action recommendations in cheap talk](solutions/FE270/v1/) | No. Six responses cannot fit five action labels. | [Checked](solutions/FE270/v1/lean/Solution.lean) | Pending |
 | [FE264 · Greedy dynamic persuasion](solutions/FE264/v1/) | No. Delaying some recommendations speeds up adoption. | [Checked](solutions/FE264/v1/lean/Solution.lean) | Pending |
