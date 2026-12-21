@@ -707,4 +707,6 @@ The substantive lesson is that the domain itself supplies considerable regularit
 
 **Earlier FrontierEcon result.** [FE001](https://frontierecontheory.com/#p1) allowed unbounded likelihood ratios but required Blackwell monotonicity. FE232 only requires equal costs for Blackwell-equivalent experiments. The same characterization follows from weaker assumptions.
 
+The [October 2026 revision by Bordoli and Iijima](https://drive.google.com/file/d/1mNnJhvVGjMtfa8_3rBzgpmMokn4l-tyb/view?usp=sharing) retains the bounded domain and monotonicity assumption. For a related characterization by monotone derivations on finite matrices, see [Farooq, Fritz, Haapasalo and Tomamichel, Proposition 14](https://arxiv.org/pdf/2301.07353#page=20).
+
 Harbor and a separate offline replay checked the original Lean proof with Lean 4.36.0. The pinned environment includes Mathlib.Basic.Real.Basic. The axiom report for resolution lists only propext, Classical.choice and Quot.sound. Human review is pending. No priority claim is made.
