@@ -25,6 +25,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 | [FE224 · Inclusive posted prices](solutions/FE224/v1/) | With two bidders, three signal ranges yield revenue 451/90 against an inclusive price of 5. | [Checked](solutions/FE224/v1/lean/Solution.lean) | Pending |
 | [FE191 · The value of commitment](solutions/FE191/v1/) | Commitment strictly improves the sender’s payoff with probability approaching one as states and actions grow at arbitrary relative rates. | [Checked](solutions/FE191/v1/lean/Solution.lean) | Pending |
 | [FE209 · Definability of the Shapley operator](solutions/FE209/v1/) | A semialgebraic two-state game has a mixed Shapley operator undefinable in every o-minimal expansion. | [Checked](solutions/FE209/v1/lean/Solution.lean) | Pending |
+| [FE221 · Alternation in stable cycles](solutions/FE221/v1/) | **[Previous solution · sparklesviii23](https://github.com/sparklesviii23/solved-conjectures/tree/d97ecc35500686c01905ff4f6ac71636b0ddc27c/results/game-theory/biggar-papadimitriou-2026-section-5-alternation)** · Verified a smaller 3×3 counterexample with six profiles. | [Checked](solutions/FE221/v1/lean/Solution.lean) | Pending |
 
 Lean checks the formal propositions. Assessing their correspondence to the economic questions requires separate review. The scope reports are model reviews. No claim of priority is made.
 
@@ -36,6 +37,7 @@ Each directory contains a short explanation, manuscript, formalization, review a
 
 ## Original questions
 
+- [Oliver Biggar and Christos H. Papadimitriou, *Computing stable limit cycles of learning in games*, Section 5, p. 19 and Definition 1.4](https://arxiv.org/pdf/2602.11315#page=19)
 - [Bolte, Gaubert and Vigeral, Definable zero-sum stochastic games, question Q](https://arxiv.org/pdf/1301.1967v1#page=3)
 - [Kamenica (2019), p. 266, notes 63 and 65](https://www.kevindorst.com/uploads/8/8/1/7/88177244/kamenica_-_bayesian_persuasion_and_information_design_-_2019.pdf#page=18)
 - [Azrieli and Rehbeck, Marginal Stochastic Choice, footnote 15](https://onlinelibrary.wiley.com/doi/full/10.3982/TE6021)
