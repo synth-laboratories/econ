@@ -1,0 +1,19 @@
+# Prior work and corrections
+
+Updated 21 December 2026. These notes supplement the original dated submissions. Each Lean file, execution record and original submission time remains unchanged. The links support attribution. Independent technical review is pending.
+
+## FE212 · Previous solution by Ji Ho Bae
+
+**Ji Ho Bae previously answered the uniform-attraction question and supplied Lean code.** See [Theorem 1](https://zenodo.org/records/23353427/files/Proof.pdf#page=2), [Remark 10](https://zenodo.org/records/23353427/files/Proof.pdf#page=8) and the [14 October 2026 deposit](https://zenodo.org/records/23353427). The [FrontierEcon submission](solutions/FE212/v1/) gives an alternative five-player construction.
+
+[Biggar and Papadimitriou](https://arxiv.org/pdf/2502.07975v4#page=12) ask whether a sink whose content fails to attract nearby play must contain a local source. Uniform attraction requires the same time bound to work across a neighborhood. Pointwise attraction allows different times for different starting states. The distinction matters when comparing counterexamples.
+
+- [Abbadi, Laraki and Mertikopoulos](https://arxiv.org/pdf/2608.13810v1#page=11) had already shown instability without a pure local source. Their [Remark G.2](https://arxiv.org/pdf/2608.13810v1#page=42) identifies a mixed local source.
+- [Adriano Pecere](https://zenodo.org/records/24754037) and [Siddharth Agrawal](https://zenodo.org/records/25144765) also report failure of pointwise attraction.
+- [Ruixue Yuan and Zhenyu Sun, Theorem 1.1(iii)](https://zenodo.org/records/25424814/files/replicator_IV.pdf#page=3) give a four-by-four game exhibiting failure of uniform attraction despite pointwise convergence away from the excluded corner.
+
+## FE171 · Stronger concurrent result by Lin, Shi and Xie
+
+For an additive buyer with independent item values, the [FrontierEcon proof](solutions/FE171/v1/) gives a polynomial menu-size bound at fixed relative loss. **Tingyi Lin, Yichen Shi and Hongrui Xie report a stronger linear bound** in [Theorem 1 of *Computing Near-Optimal Auctions with Linear-Size Menus*](https://arxiv.org/pdf/2612.30903v1#page=9).
+
+The [arXiv record](https://arxiv.org/abs/2612.30903) dates their submission to 18 December 2026. The FrontierEcon proof was committed on 19 December. The paper appeared in the arXiv listing on 21 December. These dates leave priority unsettled.

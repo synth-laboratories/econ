@@ -44,14 +44,16 @@ FE209 passed an independent offline Lean check after a Harbor upload failure. Th
 
 FE191 passed the final Harbor check on the persistent continuation with the same three standard axioms. The original interrupted trial only checked a partial file.
 
+FE152, FE264, FE266, FE270 and FE271 passed Lean checks. For FE152 the negative result concerns fixed lists. The positive construction changes the lists. For FE266 global optimality also uses Nutz and Zhang’s Proposition 3.12. For FE271 the game is fixed before the step and the starting point can depend on the step.
+
 The checks used a prepopulated Lake project. With Elan, Python 3.11+ and access to the pinned dependencies, the corresponding source checks from this repository are
 
 ```sh
 set -e
-for edition in FE94/v1 FE188/v1 FE189/v1 FE196/v1 FE196/v2 FE200/v1 FE171/v1 FE190/v1 FE193/v1 FE203/v1 FE216/v1 FE212/v1 FE201/v1 FE107/v1 FE73/v1 FE142/v1 FE220/v1 FE224/v1 FE191/v1 FE221/v1 FE9/v1 FE222/v1 FE223/v1 FE1/v1 FE231/v1 FE209/v1; do
-  python3 -B validate.py --json "solutions/$edition"
+for edition in solutions/FE*/v*/; do
+  python3 -B validate.py --json "$edition"
   (
-    cd "solutions/$edition/lean"
+    cd "${edition}lean"
     lake update
     lake exe cache get
     if test -f Model.lean; then lake build Model; fi

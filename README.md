@@ -6,17 +6,22 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 
 | Question | Result | Lean | Human technical review |
 | --- | --- | --- | --- |
+| [FE271 · Extragradient in ratio games](solutions/FE271/v1/) | No. One game defeats every positive common step size. | [Checked](solutions/FE271/v1/lean/Solution.lean) | Pending |
+| [FE270 · Action recommendations in cheap talk](solutions/FE270/v1/) | No. Six responses cannot fit five action labels. | [Checked](solutions/FE270/v1/lean/Solution.lean) | Pending |
+| [FE264 · Greedy dynamic persuasion](solutions/FE264/v1/) | No. Delaying some recommendations speeds up adoption. | [Checked](solutions/FE264/v1/lean/Solution.lean) | Pending |
+| [FE266 · Prize cutoffs in risk-taking contests](solutions/FE266/v1/) | No. One prize beats both broader cutoffs for runner-up performance. | [Checked](solutions/FE266/v1/lean/Solution.lean) | Pending |
+| [FE152 · Observation networks and learning rates](solutions/FE152/v1/) | No. Changing lists can beat two for every position. | [Checked](solutions/FE152/v1/lean/Solution.lean) | Pending |
 | [FE094 · Revealed preference with an unknown axis](solutions/FE94/v1/) | A consistent dataset need not admit any common single-peaked axis. Replication. | [Checked](solutions/FE94/v1/lean/Solution.lean) | Pending |
 | [FE188 · Negotiation and mediation](solutions/FE188/v1/) | For biases between 1/8 and 1/2, almost surely terminating negotiation cannot attain the mediated optimum in the specified model. | [Checked](solutions/FE188/v1/lean/Solution.lean) | Pending |
 | [FE189 · Learning on fixed networks](solutions/FE189/v1/) | One fixed network admits at least three distinct stationary linear Bayesian equilibria. | [Checked](solutions/FE189/v1/lean/Solution.lean) | Pending |
 | [FE196 · Competitive persuasion](solutions/FE196/v1/) · [Binary-state proof and ties](solutions/FE196/v2/) | With a unique collusive optimum, Blackwell-connectedness is unnecessary for the pure-equilibrium guarantee under expected posterior payoffs. | [Checked](solutions/FE196/v1/lean/Solution.lean) | Pending |
 | [FE200 · Evacuation time](solutions/FE200/v1/) | Faster entry can delay completion at equilibrium. Alternative counterexample to a previously refuted conjecture. | [Checked](solutions/FE200/v1/lean/Solution.lean) | Pending |
-| [FE171 · Polynomial menus](solutions/FE171/v1/) | For fixed accuracy, polynomially many offers suffice for one additive buyer with independent values and one purchase. | [Checked](solutions/FE171/v1/lean/Solution.lean) | Pending |
+| [FE171 · Polynomial menus](solutions/FE171/v1/) | [Stronger concurrent result by Lin, Shi and Xie](https://arxiv.org/pdf/2612.30903v1#page=9) · Their bound is linear at fixed accuracy. This proof gives a polynomial bound. | [Checked](solutions/FE171/v1/lean/Solution.lean) | Pending |
 | [FE190 · Sequential auctions](solutions/FE190/v1/) | With equal values and real bids, weak dominance precludes exact VCG payments even for one good. | [Checked](solutions/FE190/v1/lean/Solution.lean) | Pending |
 | [FE193 · Whole-bundle trading cycles](solutions/FE193/v1/) | Every strategy-proof rule that weakly improves on whole-bundle TTC at all strict separable profiles coincides with it. | [Checked](solutions/FE193/v1/lean/Solution.lean) | Pending |
 | [FE203 · Pricing regret](solutions/FE203/v1/) | In Model 1, increasing inventory from 16 to 17 can lower minimax regret from 5 to 4. | [Checked](solutions/FE203/v1/lean/Solution.lean) | Pending |
 | [FE216 · Blackwell experiments](solutions/FE216/v1/) | Pairwise support and distinctness tests characterize power universality for all compatible finite support constraints. | [Checked](solutions/FE216/v1/lean/Solution.lean) | Pending |
-| [FE212 · Replicator dynamics](solutions/FE212/v1/) | A five-player game has nonattracting sink content with no pure or mixed local source. | [Checked](solutions/FE212/v1/lean/Solution.lean) | Pending |
+| [FE212 · Replicator dynamics](solutions/FE212/v1/) | **[Previous solution by Ji Ho Bae](https://zenodo.org/records/23353427)** · An alternative five-player example also rules out pure and mixed local sources. | [Checked](solutions/FE212/v1/lean/Solution.lean) | Pending |
 | [FE201 · Gains from trade](solutions/FE201/v1/) | Common buyer and seller prices preserve both Result I approximation rates. | [Checked](solutions/FE201/v1/lean/Solution.lean) | Pending |
 | [FE107 · Persuasion with diminishing returns](solutions/FE107/v1/) | Independent ordered sources admit a quartic guarantee with unrestricted local messages. | [Checked](solutions/FE107/v1/lean/Solution.lean) | Pending |
 | [FE073 · Restricted games](solutions/FE73/v1/) | With anonymity and a fixed population, Nash or common-precision logit restrictions survive on each domain. | [Checked](solutions/FE73/v1/lean/Solution.lean) | Pending |
@@ -39,6 +44,8 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 | [FE247 · Contracts capped in every round](solutions/FE247/v1/) | Forced linear regret with three hidden actions. | [Checked](solutions/FE247/v1/lean/Solution.lean) | Pending |
 | [FE228 · Truthful multi-unit auctions](solutions/FE228/v1/) | Forced queries for every positive quantity from both bidders. | [Checked](solutions/FE228/v1/lean/Solution.lean) | Pending |
 | [FE231 · Conditional risk after matching (historical conjecture)](solutions/FE231/v1/) | Constructed densities whose likelihood ratio defeats every cutoff pair. | [Checked](solutions/FE231/v1/lean/Solution.lean) | Pending |
+
+[Earlier solutions and concurrent work](PRIOR-WORK.md) · [Verification and replay](VERIFICATION.md)
 
 Lean checks the formal propositions. Assessing their correspondence to the economic questions requires separate review. The scope reports are model reviews. No claim of priority is made.
 
