@@ -30,6 +30,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 | [FE222 · Approximate equilibria in weighted congestion games](solutions/FE222/v1/) | **[Previous solution · SOMEBODYJUN/co-work-anl](https://github.com/SOMEBODYJUN/co-work-anl/blob/057468b3fbfe99cd6ed32cfa099734a9ab3a4055/archives/weighted-congestion/papers/linear-article-assets/linear_threshold_article.tex)** · Formalized linear growth using a separate congestion game construction. | [Checked](solutions/FE222/v1/lean/Solution.lean) | Pending |
 | [FE223 · Temporal proportionality for mixed goods and chores](solutions/FE223/v1/) | Matched ranks backward to preserve fairness at every prefix. | [Checked](solutions/FE223/v1/lean/Solution.lean) | Pending |
 | [FE001 · Automatic continuity of information costs](solutions/FE1/v1/) | [Bounded case · Bordoli and Iijima](https://arxiv.org/html/2509.00229v1#A3.SS3.SSS3) · Controlled unbounded likelihood ratios by bounding discarded information costs. | [Checked](solutions/FE1/v1/lean/Solution.lean) | Pending |
+| [FE231 · Conditional risk after matching (historical conjecture)](solutions/FE231/v1/) | Constructed densities whose likelihood ratio defeats every cutoff pair. | [Checked](solutions/FE231/v1/lean/Solution.lean) | Pending |
 
 Lean checks the formal propositions. Assessing their correspondence to the economic questions requires separate review. The scope reports are model reviews. No claim of priority is made.
 
@@ -41,6 +42,7 @@ Each directory contains a short explanation, manuscript, formalization, review a
 
 ## Original questions
 
+- [Hector Chade and Jan Eeckhout, *Stochastic Sorting*, September 2016 draft, pp. 10–11](https://economics-sp.fgv.br/sites/economics-sp.fgv.br/files/jan_eeckout.pdf#page=11)
 - [Luciano Pomatto, Philipp Strack and Omer Tamuz, *The Cost of Information*, Appendix A, p. 25](https://arxiv.org/pdf/1812.04211v1#page=25)
 - [Tianqi Chen, *Temporal Fair Division: Simultaneous Guarantees for Goods and Chores*, Section 6, p. 24](https://arxiv.org/pdf/2611.23782#page=24)
 - [George Christodoulou, Martin Gairing, Yiannis Giannakopoulos, Diogo Poças and Clara Waldmann, *Existence and Complexity of Approximate Equilibria in Weighted Congestion Games*, Section 7, p. 20, first follow-up question](https://arxiv.org/pdf/2002.07466#page=21)
