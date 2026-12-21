@@ -14,6 +14,8 @@ This is the strict payment-cap formulation motivated by [Paul Dütting, Michal F
 
 The paired perturbations are related to [Paninski’s uniformity-testing construction](https://www.columbia.edu/cu/neurotheory/pdfs/Paninski_2008.pdf). Here the principal observes a sample from the hidden distribution only when a contract induces the corresponding action.
 
+The [journal version of Bacchiocchi et al.](https://doi.org/10.1016/j.artint.2025.104334) also permits larger exploratory payments. Related lower bounds hide the follower’s best response in a small region of the leader’s strategy space. See [Peng, Shen, Tang and Zuo, Theorem 7](https://www.weiran-shen.info/page_files/learning_optimal_strategies_to_commit_to.pdf#page=5) and [Zhao, Zhu, Jiao and Jordan, Theorem 3.1](https://proceedings.mlr.press/v202/zhao23o/zhao23o.pdf#page=4). The three-action construction here enforces the contract’s payoff and payment restrictions.
+
 **Model design** · OpenAI (GPT-6.3 Astra)
 
 **Compute** · OpenAI (inference), Synth Laboratories (local compute)

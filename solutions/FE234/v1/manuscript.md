@@ -950,4 +950,6 @@ Several explanatory observations are developed directly in this exposition, incl
 
 The binary tree objective is the uniform-weight case of exponential prefix coding. See [Michael B. Baer, §I](https://arxiv.org/abs/cs/0701011). The economic argument links that score to disclosure and constructs a payoff attaining the bound.
 
+The uniform-prior construction appears in Appendix E, Proposition 5.5(3) of the source paper. [Baer’s generalized Huffman analysis](https://arxiv.org/pdf/cs/0702059) treats the underlying discounted tree optimization. [Dilworth, Howard and Roberts](https://arxiv.org/abs/math/0011239) connect code lengths to additive approximate convexity. This comparison uses a multiplicative pooling condition.
+
 Harbor and a separate offline replay checked the original Lean proof with Lean 4.36.0. The pinned environment includes Mathlib.Basic.Real.Basic. The axiom report for resolution lists only propext, Classical.choice and Quot.sound. Human review is pending. No priority claim is made.
