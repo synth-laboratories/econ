@@ -27,6 +27,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 | [FE209 · Definability of the Shapley operator](solutions/FE209/v1/) | A semialgebraic two-state game has a mixed Shapley operator undefinable in every o-minimal expansion. | [Checked](solutions/FE209/v1/lean/Solution.lean) | Pending |
 | [FE221 · Alternation in stable cycles](solutions/FE221/v1/) | **[Previous solution · sparklesviii23](https://github.com/sparklesviii23/solved-conjectures/tree/d97ecc35500686c01905ff4f6ac71636b0ddc27c/results/game-theory/biggar-papadimitriou-2026-section-5-alternation)** · Verified a smaller 3×3 counterexample with six profiles. | [Checked](solutions/FE221/v1/lean/Solution.lean) | Pending |
 | [FE009 · Network common learning with binary signals](solutions/FE9/v1/) | Characterized learning using finite trees and counts of signal patterns. | [Checked](solutions/FE9/v1/lean/Solution.lean) | Pending |
+| [FE222 · Approximate equilibria in weighted congestion games](solutions/FE222/v1/) | **[Previous solution · SOMEBODYJUN/co-work-anl](https://github.com/SOMEBODYJUN/co-work-anl/blob/057468b3fbfe99cd6ed32cfa099734a9ab3a4055/archives/weighted-congestion/papers/linear-article-assets/linear_threshold_article.tex)** · Formalized linear growth using a separate congestion game construction. | [Checked](solutions/FE222/v1/lean/Solution.lean) | Pending |
 
 Lean checks the formal propositions. Assessing their correspondence to the economic questions requires separate review. The scope reports are model reviews. No claim of priority is made.
 
@@ -38,6 +39,7 @@ Each directory contains a short explanation, manuscript, formalization, review a
 
 ## Original questions
 
+- [George Christodoulou, Martin Gairing, Yiannis Giannakopoulos, Diogo Poças and Clara Waldmann, *Existence and Complexity of Approximate Equilibria in Weighted Congestion Games*, Section 7, p. 20, first follow-up question](https://arxiv.org/pdf/2002.07466#page=21)
 - [Olga Rospuskova, Omer Tamuz and Jake Zhang, *Local Global Games and Network Common Learning*, July 2026 version, Definition 1 and section 5, p. 14](https://tamuz.caltech.edu/papers/glocal.pdf#page=14)
 - [Oliver Biggar and Christos H. Papadimitriou, *Computing stable limit cycles of learning in games*, Section 5, p. 19 and Definition 1.4](https://arxiv.org/pdf/2602.11315#page=19)
 - [Bolte, Gaubert and Vigeral, Definable zero-sum stochastic games, question Q](https://arxiv.org/pdf/1301.1967v1#page=3)
