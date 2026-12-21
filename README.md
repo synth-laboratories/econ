@@ -24,6 +24,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 | [FE220 · Regret matching+](solutions/FE220/v1/) | A fixed potential game attains square-root regret when the initial profile may depend on the horizon. | [Checked](solutions/FE220/v1/lean/Solution.lean) | Pending |
 | [FE224 · Inclusive posted prices](solutions/FE224/v1/) | With two bidders, three signal ranges yield revenue 451/90 against an inclusive price of 5. | [Checked](solutions/FE224/v1/lean/Solution.lean) | Pending |
 | [FE191 · The value of commitment](solutions/FE191/v1/) | Commitment strictly improves the sender’s payoff with probability approaching one as states and actions grow at arbitrary relative rates. | [Checked](solutions/FE191/v1/lean/Solution.lean) | Pending |
+| [FE209 · Definability of the Shapley operator](solutions/FE209/v1/) | A semialgebraic two-state game has a mixed Shapley operator undefinable in every o-minimal expansion. | [Checked](solutions/FE209/v1/lean/Solution.lean) | Pending |
 
 Lean checks the formal propositions. Assessing their correspondence to the economic questions requires separate review. The scope reports are model reviews. No claim of priority is made.
 
@@ -35,6 +36,7 @@ Each directory contains a short explanation, manuscript, formalization, review a
 
 ## Original questions
 
+- [Bolte, Gaubert and Vigeral, Definable zero-sum stochastic games, question Q](https://arxiv.org/pdf/1301.1967v1#page=3)
 - [Kamenica (2019), p. 266, notes 63 and 65](https://www.kevindorst.com/uploads/8/8/1/7/88177244/kamenica_-_bayesian_persuasion_and_information_design_-_2019.pdf#page=18)
 - [Azrieli and Rehbeck, Marginal Stochastic Choice, footnote 15](https://onlinelibrary.wiley.com/doi/full/10.3982/TE6021)
 - [Goltsman, Hörner, Pavlov and Squintani, Mediation, Arbitration and Negotiation](https://warwick.ac.uk/fac/soc/economics/staff/fsquintani/research/goltsman_horner_pavlov_squintani_jet.pdf#page=14)
