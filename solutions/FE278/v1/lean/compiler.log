@@ -1,0 +1,258 @@
+Lean (version 4.36.0, arm64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Entry.lean:280:42: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Entry.lean:280:65: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Entry.lean:280:42: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Entry.lean:280:65: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Entry.lean:285:48: warning: This simp argument is unused:
+  sumRegion
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [utility, allocation, payment, bundle, retract_eq hz, h, max_eq_right (sub_nonneg.mpr h), dot, score,
+    onePoint]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:286:9: warning: This simp argument is unused:
+  max_eq_right (sub_nonneg.mpr h)
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [utility, allocation, payment, bundle, sumRegion, retract_eq hz, h, dot, score, onePoint]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:287:48: warning: This simp argument is unused:
+  sumRegion
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [utility, allocation, payment, bundle, retract_eq hz, h, max_eq_left (sub_nonpos.mpr (le_of_not_ge h)),
+    dot, zeroPoint, score]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:575:66: warning: This simp argument is unused:
+  uIcc_of_le zero_le_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:598:29: warning: This simp argument is unused:
+  uIcc_of_le zero_le_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:679:29: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [right, v, B, bundle_utility hp (show (1, s) ∈ square from ⟨memI1, hs⟩), max_eq_right q, score,
+    Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:679:39: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [right, v, B, bundle_utility hp (show (1, s) ∈ square from ⟨memI1, hs⟩), max_eq_right q, score,
+    Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:685:29: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [top, v, B, bundle_utility hp (show (s, 1) ∈ square from ⟨hs, memI1⟩), max_eq_right q, score,
+    Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:685:39: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [top, v, B, bundle_utility hp (show (s, 1) ∈ square from ⟨hs, memI1⟩), max_eq_right q, score,
+    Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:893:27: warning: This simp argument is unused:
+  Nat.add_sub_cancel
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.pow_apply, zero_mul, zero_sub, pow_succ _ (n + 1), pow_succ _ n]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:895:44: warning: Unused tactic linter: `<;>` can be removed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Entry.lean:895:48: warning: Unused tactic linter: `ring` is never executed.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Entry.lean:895:48: warning: this tactic is never executed
+
+Note: This linter can be disabled with `set_option linter.unreachableTactic false`
+Entry.lean:903:59: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Entry.lean:903:59: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Entry.lean:921:60: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Entry.lean:921:60: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Entry.lean:961:37: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [centerVal, denom, Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:961:47: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [centerVal, denom, Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:975:89: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Entry.lean:975:89: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Entry.lean:1106:40: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [centerWeight, denom, Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:1106:50: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [centerWeight, denom, Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:1141:28: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Entry.lean:1141:28: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Entry.lean:1328:40: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [centerWeight, denom, Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:1328:50: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [centerWeight, denom, Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:1332:46: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [referenceEdge, centerVal, denom, Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:1332:56: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [referenceEdge, centerVal, denom, Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:1336:30: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Entry.lean:1336:30: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Entry.lean:1376:48: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [centerVal, denom, Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:1376:58: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [centerVal, denom, Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:1377:51: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [centerWeight, denom, Prod.snd]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:1377:61: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [centerWeight, denom, Prod.fst]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:1422:30: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Entry.lean:1422:30: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+Entry.lean:1628:44: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rightMarginal, transferWeight, Prod.snd, MeasureTheory.integral_const_mul,
+    MeasureTheory.integral_mul_const, b.integral]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:1628:54: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [rightMarginal, transferWeight, Prod.fst, MeasureTheory.integral_const_mul,
+    MeasureTheory.integral_mul_const, b.integral]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:1634:42: warning: This simp argument is unused:
+  Prod.fst
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [topMarginal, transferWeight, Prod.snd, MeasureTheory.integral_const_mul, c.integral]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:1634:52: warning: This simp argument is unused:
+  Prod.snd
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [topMarginal, transferWeight, Prod.fst, MeasureTheory.integral_const_mul, c.integral]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+Entry.lean:1704:15: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+Entry.lean:1715:15: warning: `if_neg` has been deprecated: Use `ite_eq_right` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵n̵e̵g̵i̲t̲e̲_̲e̲q̲_̲r̲i̲g̲h̲t̲
+'FE278.resolution' depends on axioms: [propext, Classical.choice, Quot.sound]
+replaying Entry

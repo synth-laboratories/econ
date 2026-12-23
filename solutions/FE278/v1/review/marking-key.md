@@ -1,0 +1,10 @@
+# Scoring key
+
+Give two for a justified inference, one for partial understanding and zero for an incorrect or missing answer. Accept equivalent arguments and notation. Mastery requires two points on every item including the counterfactual.
+
+1. The buyer alone knows two additive values. The seller offers truthful, individually rational mechanisms including fractional or random allocations. Count distinct allocation and payment pairs everywhere with the outside option included once. Deterministic menus alone are too narrow.
+2. Exhibit a fixed density and positive radius with a fixed finite cap (two here) so that every admissible neighbor admits some exactly optimal menu at or below the cap. Neither a common price nor uniqueness is required. A single isolated optimum would not suffice.
+3. By comparing reports, every menu option has slope in the changed value between zero and one. Taking the buyer's best option preserves that bound. Bundle utility has slope one on its sale region, so its advantage is weakly increasing there. Strict increase is unnecessary.
+4. Moving nonnegative sale-region weight to an upper edge raises or preserves the utility advantage. Its coefficient in the revenue difference is negative, giving a lower bound. Below the cutoff the bundle gives zero and any rival gives nonnegative utility by participation. Positive interior weights make this contribution favorable.
+5. Asymmetry can leave opposite imbalances on the two edges. Split or redirect weight to balance each separately while preserving favorable net weight on every upper segment. Those tails pair with the increasing advantage. Total mass equality alone misses direction and location.
+6. The integral of a whole number of periods is zero. The new densities stay normalized, positive, smooth and uniformly close. The first derivative can grow without bound and with it the change in the interior weight. The proof's positivity and margin guarantees cease to follow. This observation alone neither certifies nor excludes bundling for that sequence.

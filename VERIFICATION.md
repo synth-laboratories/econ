@@ -50,6 +50,12 @@ FE251, FE252, FE254 and FE262 passed Lean checks. FE252 uses the exact best resp
 
 FE207 and FE214 passed their final Harbor checks. The [diameter growth bound](solutions/FE207/v1/review/corollary.md) and [quadratic time estimate](solutions/FE214/v1/review/corollary.md) were checked in separate Lean extensions. FE178, FE226 and FE260 recorded zero on the original verifier. Later offline checks passed on the same source bytes. See the original rewards and replay records for [FE178](solutions/FE178/v1/traces/), [FE226](solutions/FE226/v1/traces/) and [FE260](solutions/FE260/v1/traces/). The original scores stand.
 
+The editions below began with a supplied mathematical argument and a list of imports. The formalizer received no previous Lean proof body. The original drafting prompts are incomplete. Each new record starts with the disclosed inputs, includes the failed attempts and ends with the automated reviews. These are formalization records. They carry no discovery score or claim of priority.
+
+Each source passed Lean 4.36.0 and kernel replay twice, once during the recorded session and once from the exact release file. The version directories include the compiler diagnostics, the assumptions of the named theorem and a script to reconstruct the source from recorded edits. Human review of statement fidelity remains pending.
+
+- [FE278](solutions/FE278/v1/lean/replay.json) · `41d26e458cbca85b818410883c5949a5cd903b3762edf86c66e6f9505a6a743e` · [Trace and replay](solutions/FE278/v1/traces/README.md)
+
 The checks used a prepopulated Lake project. With Elan, Python 3.11+ and access to the pinned dependencies, the corresponding source checks from this repository are
 
 ```sh
