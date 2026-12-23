@@ -1,0 +1,14 @@
+import Mathlib.Analysis.Convex.StdSimplex
+import Mathlib.Analysis.SpecialFunctions.Pow.Real
+import Mathlib.Data.List.Induction
+import Mathlib.Topology.Order.Compact
+import Mathlib.Tactic.Linarith
+import Mathlib.Tactic.NormNum
+import Mathlib.Tactic.Positivity
+import Mathlib.Tactic.Ring
+import Mathlib.Tactic.FieldSimp
+import Mathlib.Tactic.GCongr
+import Mathlib.Analysis.Calculus.Deriv.MeanValue
+import Mathlib.Analysis.Real.Sqrt
+import Mathlib.Analysis.SpecialFunctions.ExpDeriv
+import Mathlib.Analysis.SpecialFunctions.Log.Deriv

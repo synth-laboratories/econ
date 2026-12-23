@@ -54,6 +54,7 @@ The editions below began with a supplied mathematical argument and a list of imp
 
 Each source passed Lean 4.36.0 and kernel replay twice, once during the recorded session and once from the exact release file. The version directories include the compiler diagnostics, the assumptions of the named theorem and a script to reconstruct the source from recorded edits. Human review of statement fidelity remains pending.
 
+- [FE244](solutions/FE244/v1/lean/replay.json) · `8c4cf1096f3dc47b82d98fc3289019cd73c1101cf4d106ee16ba187be3d0cafe` · [Trace and replay](solutions/FE244/v1/traces/README.md)
 - [FE278](solutions/FE278/v1/lean/replay.json) · `41d26e458cbca85b818410883c5949a5cd903b3762edf86c66e6f9505a6a743e` · [Trace and replay](solutions/FE278/v1/traces/README.md)
 
 The checks used a prepopulated Lake project. With Elan, Python 3.11+ and access to the pinned dependencies, the corresponding source checks from this repository are

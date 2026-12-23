@@ -6,6 +6,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 
 | Question | Result | Lean | Human technical review |
 | --- | --- | --- | --- |
+| [FE244 · Terminal feedback with a farsighted receiver](solutions/FE244/v1/) | Yes. Recommending the receiver’s best alternative limits both losses. [Bacchiocchi and coauthors previously proved these rates for myopic receivers](solutions/FE244/v1/review/prior.md). | [Replayed](solutions/FE244/v1/lean/Solution.lean) | Pending |
 | [FE278 · A smooth neighborhood of optimal bundling](solutions/FE278/v1/) | No. Bundling stays optimal throughout a smooth neighborhood. [Chen and Gui give a related symmetric criterion](solutions/FE278/v1/review/prior.md). | [Replayed](solutions/FE278/v1/lean/Solution.lean) | Pending |
 | [FE207 · Diameter under selfish edge swaps](solutions/FE207/v1/) | No. Ordinary swap equilibrium can exceed every polylogarithmic diameter bound. [Alimi, Bilò, Gawendowicz and Lenzner previously proved unboundedness](https://arxiv.org/pdf/2612.27395#page=4). [Growth estimate](solutions/FE207/v1/review/corollary.md). | [Checked](solutions/FE207/v1/lean/Solution.lean) | Pending |
 | [FE178 · Unanimity with hidden arrival order](solutions/FE178/v1/) | No. Unanimity can be arbitrarily misleading under hidden random order. [Tohya Sugano previously showed a reversal under deterministic order](https://arxiv.org/pdf/2612.21919#page=5). | [Replayed](solutions/FE178/v1/lean/Solution.lean) | Pending |
@@ -67,6 +68,7 @@ Each directory contains a short explanation, manuscript, formalization, review a
 
 ## Original questions
 
+- FE244 · [Martino Bernasconi, Matteo Castiglioni, Alberto Marchesi, Nicola Gatti and Francesco Trovò, *Sequential Information Design: Learning to Persuade in the Dark*](https://arxiv.org/pdf/2209.03927#page=9), September 2022 preprint, §7 after Theorem 6.
 - FE278 · [Patrick Lahr, Axel Niemeyer and Marek Pycia, *Complex Menus in Discriminatory Pricing*](https://arxiv.org/pdf/2611.07128v1#page=16), Remark 3, p. 16, C¹ specialization.
 - [Hector Chade and Jan Eeckhout, *Stochastic Sorting*, September 2016 draft, pp. 10–11](https://economics-sp.fgv.br/sites/economics-sp.fgv.br/files/jan_eeckout.pdf#page=11)
 - [Luciano Pomatto, Philipp Strack and Omer Tamuz, *The Cost of Information*, Appendix A, p. 25](https://arxiv.org/pdf/1812.04211v1#page=25)

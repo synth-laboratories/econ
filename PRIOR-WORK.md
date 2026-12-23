@@ -2,6 +2,10 @@
 
 Updated 23 December 2026. These notes supplement the original dated submissions. Each Lean file, execution record and original submission time remains unchanged. The links support attribution. Independent technical review is pending.
 
+## FE244 · Terminal feedback with a farsighted receiver
+
+Bernasconi and coauthors established the lower frontier and matching upper exponents through two thirds. Bacchiocchi and coauthors already obtained this rate pair with myopic receivers. This result concerns one receiver who can stop taking advice and then choose an entire continuation. [Sources and comparison](solutions/FE244/v1/review/prior.md) · [Review decision](solutions/FE244/v1/review/decision.md)
+
 ## FE278 · A smooth neighborhood of optimal bundling
 
 Lahr, Niemeyer and Pycia prove density under uniform convergence and ask about stronger topologies. Chen and Gui give a related criterion under symmetry. The C¹ neighborhood here includes dependent asymmetric perturbations and the price can vary with the density. [Sources and comparison](solutions/FE278/v1/review/prior.md) · [Review decision](solutions/FE278/v1/review/decision.md)
