@@ -2,6 +2,10 @@
 
 Updated 23 December 2026. These notes supplement the original dated submissions. Each Lean file, execution record and original submission time remains unchanged. The links support attribution. Independent technical review is pending.
 
+## FE233 · Sharp polarization under an asymmetric prior
+
+Burdzy and Pitman pose the fixed-prior moment question. Arieli and Babichenko pose the high-power case. Kravchenko's symmetric value claim, with reflection and mixing, implies a proposed solution over a range of asymmetric priors. The numerical step in that claim has not been independently certified here. Fixed-grid programs, approximation and abstract attainment have earlier proofs. This edition gives an exact series, certified error and a weak-limit experiment without claiming a closed form or priority. [Sources and comparison](solutions/FE233/v1/review/prior.md) · [Review decision](solutions/FE233/v1/review/decision.md)
+
 ## FE244 · Terminal feedback with a farsighted receiver
 
 Bernasconi and coauthors established the lower frontier and matching upper exponents through two thirds. Bacchiocchi and coauthors already obtained this rate pair with myopic receivers. This result concerns one receiver who can stop taking advice and then choose an entire continuation. [Sources and comparison](solutions/FE244/v1/review/prior.md) · [Review decision](solutions/FE244/v1/review/decision.md)

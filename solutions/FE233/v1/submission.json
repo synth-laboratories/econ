@@ -1,0 +1,17 @@
+{
+  "problem": "FE233",
+  "version": "v1",
+  "authorship": "model-generated",
+  "lean": true,
+  "credits": {
+    "model_design": [
+      "Google DeepMind (Gemini 4 Neon High, draft research)",
+      "OpenAI (GPT-6.2 Sol, formalization and review, GPT-6.3 Astra, editing)"
+    ],
+    "compute": [
+      "Google (draft inference)",
+      "OpenAI (inference)",
+      "Synth Laboratories (local compute)"
+    ]
+  }
+}

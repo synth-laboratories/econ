@@ -6,6 +6,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 
 | Question | Result | Lean | Human technical review |
 | --- | --- | --- | --- |
+| [FE233 · Sharp polarization under an asymmetric prior](solutions/FE233/v1/) | Calibrated grids give an exact series and an attaining experiment. [Earlier partial solution claim by Kravchenko with Burdzy and Pitman’s mixing argument](solutions/FE233/v1/review/prior.md). | [Replayed](solutions/FE233/v1/lean/Solution.lean) | Pending |
 | [FE244 · Terminal feedback with a farsighted receiver](solutions/FE244/v1/) | Yes. Recommending the receiver’s best alternative limits both losses. [Bacchiocchi and coauthors previously proved these rates for myopic receivers](solutions/FE244/v1/review/prior.md). | [Replayed](solutions/FE244/v1/lean/Solution.lean) | Pending |
 | [FE278 · A smooth neighborhood of optimal bundling](solutions/FE278/v1/) | No. Bundling stays optimal throughout a smooth neighborhood. [Chen and Gui give a related symmetric criterion](solutions/FE278/v1/review/prior.md). | [Replayed](solutions/FE278/v1/lean/Solution.lean) | Pending |
 | [FE207 · Diameter under selfish edge swaps](solutions/FE207/v1/) | No. Ordinary swap equilibrium can exceed every polylogarithmic diameter bound. [Alimi, Bilò, Gawendowicz and Lenzner previously proved unboundedness](https://arxiv.org/pdf/2612.27395#page=4). [Growth estimate](solutions/FE207/v1/review/corollary.md). | [Checked](solutions/FE207/v1/lean/Solution.lean) | Pending |
@@ -68,6 +69,7 @@ Each directory contains a short explanation, manuscript, formalization, review a
 
 ## Original questions
 
+- FE233 · [Krzysztof Burdzy and Jim Pitman, *Bounds on the probability of radically different opinions*](https://arxiv.org/pdf/1903.07773v1#page=10), Problem 5.3, pp. 10–11, fixed-prior powers. [Itai Arieli and Yakov Babichenko, §4, footnote 4](https://arxiv.org/pdf/2202.01846v1#page=13) pose the high-power version.
 - FE244 · [Martino Bernasconi, Matteo Castiglioni, Alberto Marchesi, Nicola Gatti and Francesco Trovò, *Sequential Information Design: Learning to Persuade in the Dark*](https://arxiv.org/pdf/2209.03927#page=9), September 2022 preprint, §7 after Theorem 6.
 - FE278 · [Patrick Lahr, Axel Niemeyer and Marek Pycia, *Complex Menus in Discriminatory Pricing*](https://arxiv.org/pdf/2611.07128v1#page=16), Remark 3, p. 16, C¹ specialization.
 - [Hector Chade and Jan Eeckhout, *Stochastic Sorting*, September 2016 draft, pp. 10–11](https://economics-sp.fgv.br/sites/economics-sp.fgv.br/files/jan_eeckout.pdf#page=11)
