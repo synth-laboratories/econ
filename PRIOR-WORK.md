@@ -18,6 +18,10 @@ Yoshioka, Tsujimura, and Tanaka (2025/2026, §5) prove stationary existence at s
 
 Paccagnan, Chandan, Ferguson, and Marden (2019 / ACM TEAC 2021, §7) characterize optimal local taxes via smoothness programs and conjecture P_d = Q_d for every polynomial degree d ≥ 2. [Sources and comparison](solutions/FE274/v1/review/prior.md) · [Review decision](solutions/FE274/v1/review/decision.md)
 
+## FE275 · Which memory rules sustain cooperation under implementation errors?
+
+Glynatsi, Akin, Nowak, and Hilbe (PNAS 2024, SI pp. 15–17) derive the affine reactive-n partner family and ask whether every reactive-n partner under implementation errors must have that form. [Sources and comparison](solutions/FE275/v1/review/prior.md) · [Review decision](solutions/FE275/v1/review/decision.md)
+
 ## FE229 · Region B with unrestricted market access
 
 Elliott, Galeotti, Koh and Li already restrict profit at zero consumer surplus and characterize a market where the intermediary may also limit access. The present criterion keeps every firm available and the market fixed. [Sources and comparison](solutions/FE229/v1/review/prior.md) · [Review decision](solutions/FE229/v1/review/decision.md)
