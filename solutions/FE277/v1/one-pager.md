@@ -1,0 +1,58 @@
+# Do best responders converge to a common coordination cycle?
+
+A population chooses Left or Right. At time $t \ge 0$, $x(t) \in [0, 1]$ is the share choosing Left and $y(t) \in \mathbb{R}$ is the indifference threshold, with payoff difference $s(x - y)$. Fix parameters $s > 0$, $r > 0$, and $k \in (0, 1)$, and set
+$$\alpha := \frac{r}{s} > 0, \qquad x_- := \frac{\alpha k}{1 + \alpha}, \qquad x_+ := \frac{1 + \alpha k}{1 + \alpha},$$
+which satisfy $0 < x_- < k < x_+ < 1$ (with $k - x_- = \frac{k}{1 + \alpha}$, $x_+ - k = \frac{1 - k}{1 + \alpha}$, and $x_+ - x_- = \frac{1}{1 + \alpha}$). The threshold adjusts by $y' = \alpha(x - k)$, while best-response revision obeys the differential inclusion
+$$x' = 1 - x \;\; (x > y), \qquad x' \in [-x,\, 1 - x] \;\; (x = y), \qquad x' = -x \;\; (x < y).$$
+An **admissible trajectory** is any pair $(x, y) : [0, \infty) \to \mathbb{R}^2$ that is locally absolutely continuous on bounded intervals $[0, T]$, starts in $[0, 1] \times \mathbb{R} \setminus \{(k, k)\}$, and satisfies both laws Lebesgue-almost everywhere, with **no fixed tie-breaking selection** on $x = y$. A **cycle** is the set image in $[0, 1] \times \mathbb{R}$ of a nonconstant periodic admissible solution (ignoring starting point), and the **$\omega$-limit set** $\omega(x, y)$ consists of all limits of $(x(u_j), y(u_j))$ along sequences $u_j \to \infty$.
+
+**Answer: Yes.** For every $s > 0$, $r > 0$, and $k \in (0, 1)$, there exists a **unique** cycle $\Gamma \subset [0, 1] \times \mathbb{R}$, and $\omega(x, y) = \Gamma$ for every admissible trajectory starting outside $(k, k)$. This resolves the best-response branch of the uniqueness conjecture left open after Proposition 1 of Loginov (2022). Excluding $(k, k)$ at $t = 0$ is necessary because the constant path $(k, k)$ solves the inclusion (since $0 \in [-k, 1 - k]$) with $\omega$-limit set $\{(k, k)\} \neq \Gamma$. By contrast, $y(t)$ is not restricted to $[0, 1]$ and $\Gamma$ itself can leave $[0, 1]^2$ in $y$ (e.g., at $\alpha = 1, k = 1/2$, $y_{\min} \approx -0.1217$ and $y_{\max} \approx 1.1217$).
+
+**Economic intuition.** When $x > y$, Left strictly dominates so $x$ rises exponentially toward $1$; once $x > k$, the threshold $y$ drifts upward until it overtakes $x$, flipping the best response to Right, after which $x$ decays toward $0$ until $x < k$ pulls $y$ back below $x$. Along the tie line $x = y$, the interval $[x_-, x_+]$ is a **repelling** Filippov sliding segment: on $(x_-, x_+)$ the smooth vector fields on both sides point away from the diagonal, so solutions starting on $(x_-, x_+) \setminus \{k\}$ are genuinely non-unique (they may slide for an arbitrary finite duration before exiting into either half-plane). Yet sliding obeys $x(t) - k = (x(0) - k)e^{\alpha t}$, accelerating away from $(k, k)$, so every trajectory outside $(k, k)$ escapes the diagonal, is captured by transversal alternating crossings outside $[x_-, x_+]$, and converges monotonically to the unique periodic orbit $\Gamma$.
+
+## Key construction and proof steps
+
+Write $z(t) := x(t) - y(t)$.
+
+1. **Forward invariance and universal $z'$-bounds (Lemma 1).** Because $-x \le 1 - x$ everywhere, all three branches satisfy $-x(t) \le x'(t) \le 1 - x(t)$ a.e. Applying integrating factors to $e^t x(t)$ and $e^t(1 - x(t))$ yields $0 \le x(t) \le 1$ for all $t \ge 0$. Subtracting $y' = \alpha(x - k)$ and using $(1 + \alpha)x_- = \alpha k$, $(1 + \alpha)x_+ = 1 + \alpha k$ gives the tie-breaking-independent bounds
+   $$(1 + \alpha)\bigl(x_- - x(t)\bigr) \le z'(t) \le (1 + \alpha)\bigl(x_+ - x(t)\bigr) \qquad \text{for a.e. } t \ge 0.$$
+
+2. **Global diagonal escape without selection assumptions (Lemma 3).** Every admissible trajectory starting outside $(k, k)$ reaches some $t_1 \ge 0$ with $z(t_1) \neq 0$. Indeed, if $z(t) = 0$ for *all* $t \ge 0$, then $x \equiv y$ everywhere, so $x' = y' = \alpha(x - k)$ a.e.; the integrating factor $e^{-\alpha t}(x - k)$ is constant, yielding $x(t) - k = (x(0) - k)e^{\alpha t}$ for all $t \ge 0$. Because $x(0) \neq k$ and $\alpha > 0$, $|x(t) - k| \to \infty$, contradicting $x(t) \in [0, 1]$. Negating $z \equiv 0$ globally simultaneously rules out eternal sliding, eternal chattering (even on a positive-measure Cantor set), and ever reaching $(k, k)$ from outside.
+
+3. **Exact first integrals and the monotone Poincaré map (Lemma 2).** Define
+   $$H_+(x, y) := y + \alpha x + \alpha(1 - k)\ln(1 - x) \;\;\text{on } [0, 1) \times \mathbb{R}, \qquad H_-(x, y) := y + \alpha x - \alpha k\ln x \;\;\text{on } (0, 1] \times \mathbb{R},$$
+   with diagonal restrictions $g_\pm(x) := H_\pm(x, x)$. Notice $g_+(x) - H_+(x, y) = x - y = z$ and $H_-(x, y) - g_-(x) = y - x = -z$. Direct differentiation gives
+   $$g_+'(x) = \frac{(1 + \alpha)(x_+ - x)}{1 - x} \;\;(x \in [0, 1)), \qquad g_-'(x) = \frac{(1 + \alpha)(x - x_-)}{x} \;\;(x \in (0, 1]).$$
+   Thus $g_+$ increases strictly on $[0, x_+]$ and decreases strictly on $[x_+, 1)$ to $-\infty$, while $g_-$ decreases strictly from $+\infty$ on $(0, x_-]$ and increases strictly on $[x_-, 1]$. Because $x_- < x_+$, solving $g_+(F(a)) = g_+(a)$ and $g_-(G(b)) = g_-(b)$ defines continuous, strictly decreasing half-return maps $F : [0, x_-] \to (x_+, 1)$ and $G : [x_+, 1] \to (0, x_-)$. Their composition $P := G \circ F : [0, x_-] \to (0, x_-)$ is continuous and **strictly increasing**, with $P(0) > 0$ and $P(x_-) < x_-$.
+
+4. **Half-plane evolution, boundary safety, and forced transversal crossings (Lemma 4).**
+   - *Upper leg ($z(t_1) > 0$):* Until $t_* := \inf\{t > t_1 : z(t) = 0\}$, $x' = 1 - x$ a.e., giving
+     $$1 - x(t) = \bigl(1 - x(t_1)\bigr)e^{-(t - t_1)}, \qquad y(t) = y(t_1) + \alpha(1 - k)(t - t_1) - \alpha\bigl(1 - x(t_1)\bigr)\bigl(1 - e^{-(t - t_1)}\bigr).$$
+     Because $\alpha(1 - k) > 0$, linear upward drift in $y$ against $x \le 1$ forces $t_* < \infty$. If $x(t_1) = 1$, then $x(t_*) = 1 \in (x_+, 1]$ directly (avoiding singular $H_+$). If $x(t_1) < 1$, substituting $t - t_1 = \ln\frac{1 - x(t_1)}{1 - x(t)}$ proves $H_+(x(t), y(t)) = H_+(x(t_1), y(t_1))$ *algebraically* (needing no AC chain rule for $\ln$), and $g_+(x(t_*)) = g_+(x(t_1)) - z(t_1) < g_+(x(t_1))$ forces $x(t_*) \in (x_+, 1)$ since $g_+$ increases on $[0, x_+]$.
+   - *Lower leg ($z(t_1) < 0$):* Symmetrically, $x(t) = x(t_1)e^{-(t - t_1)}$ and $y(t) = y(t_1) - \alpha k(t - t_1) + \alpha x(t_1)(1 - e^{-(t - t_1)})$; downward drift $-\alpha k(t - t_1)$ forces $t_* < \infty$ with $x(t_*) \in [0, x_-)$ (handling $x(t_1) = 0$ directly without singular $H_-$ and conserving $H_-$ when $x(t_1) > 0$).
+   - *Forced transversal crossings:* At any hit $(b, b)$ with $b \in (x_+, 1]$, continuity of $x$ and the universal bound $z' \le (1 + \alpha)(x_+ - x)$ enforce $z' \le -(1 + \alpha)\frac{b - x_+}{2} < 0$ a.e. on $[s, s + \delta]$ regardless of tie-breaking, pushing the trajectory strictly into $z < 0$ to $(G(b), G(b))$ in time $\ln\frac{b}{G(b)}$. Symmetrically, any hit $(a, a)$ with $a \in [0, x_-)$ is pushed into $z > 0$ to $(F(a), F(a))$ in time $\ln\frac{1 - a}{1 - F(a)}$. By induction, every trajectory outside $(k, k)$ enters an alternating crossing sequence $t_0 < s_0 < t_1 < s_1 < \cdots$ with $a_n = P^n(a_0)$ ($a_0 \in [0, x_-)$, $a_n \in (0, x_-)$ for $n \ge 1$) and $b_n = F(a_n) \in (x_+, 1)$, never revisiting $[x_-, x_+]$.
+
+5. **Exact uniqueness via $\Psi_k(\Delta) = 1 + 1/\alpha$ and monotone convergence (Lemma 5).** By IVT on $P(a) - a$, at least one fixed point $a^* \in (0, x_-)$ exists. At any fixed point $a \in (0, x_-)$ with $b = F(a) \in (x_+, 1)$, $g_+(b) = g_+(a)$ and $g_-(b) = g_-(a)$ expand to
+   $$(1 + \alpha)(b - a) = \alpha(1 - k)\ln\frac{1 - a}{1 - b} = \alpha k\ln\frac{b}{a}.$$
+   Setting $\Delta := \frac{1 + \alpha}{\alpha}(b - a) > 0$, $u_1 := \frac{\Delta}{2(1 - k)}$, $u_2 := \frac{\Delta}{2k}$, $E_1 := e^{2u_1} = e^{\Delta/(1-k)} > 1$, and $E_2 := e^{2u_2} = e^{\Delta/k} > 1$ turns the two equations into $\frac{1 - a}{1 - b} = E_1$ and $\frac{b}{a} = E_2$, solving linearly to
+   $$a = \frac{E_1 - 1}{E_1 E_2 - 1}, \qquad b = \frac{E_2(E_1 - 1)}{E_1 E_2 - 1}, \qquad b - a = \frac{(E_1 - 1)(E_2 - 1)}{E_1 E_2 - 1}.$$
+   Applying the exact rational identity $\frac{2(E_1 E_2 - 1)}{(E_1 - 1)(E_2 - 1)} = \frac{E_1 + 1}{E_1 - 1} + \frac{E_2 + 1}{E_2 - 1}$ converts $\frac{\Delta}{b - a} = 1 + \frac{1}{\alpha}$ into
+   $$\Psi_k(\Delta) := (1 - k)\,h\!\left(\frac{\Delta}{2(1 - k)}\right) + k\,h\!\left(\frac{\Delta}{2k}\right) = 1 + \frac{1}{\alpha}, \qquad h(u) := u\,\frac{e^{2u} + 1}{e^{2u} - 1} = u\coth u.$$
+   Differentiating gives $h'(u) = \frac{e^{2u} q(2u)}{(e^{2u} - 1)^2}$ where $q(w) := e^w - e^{-w} - 2w$ satisfies $q(0) = 0$ and $q'(w) = (e^{w/2} - e^{-w/2})^2 > 0$ for $w > 0$; thus $h'(u) > 0$ and $\Psi_k$ is strictly increasing on $(0, \infty)$. Hence $\Delta^*$, $a^*$, and $b^*$ are unique. Because $P$ is continuous and strictly increasing with $P(a) > a$ on $[0, a^*)$ and $P(a) < a$ on $(a^*, x_-]$, every iterate sequence $a_n = P^n(a_0)$ converges monotonically to $a^*$ (and $b_n = F(a_n)$ monotonically to $b^*$).
+
+6. **Explicit periodic orbit $\Gamma$, limit-set equality, and cycle uniqueness (Lemma 6 & Main Theorem).** Concatenating the upper leg from $(a^*, a^*)$ of duration $T_+^* = \ln\frac{1 - a^*}{1 - b^*} = \frac{\Delta^*}{1 - k}$ and the lower leg from $(b^*, b^*)$ of duration $T_-^* = \ln\frac{b^*}{a^*} = \frac{\Delta^*}{k}$ yields a piecewise-$C^1$ (hence locally AC) periodic solution $(x^*, y^*)$ of period $T^* = T_+^* + T_-^* = \frac{\Delta^*}{k(1 - k)}$ whose image is $\Gamma = \Gamma_+ \cup \Gamma_-$, where $\Gamma_+ = \{(x, y) \in [a^*, b^*] \times \mathbb{R} : H_+(x, y) = g_+(a^*)\}$ and $\Gamma_- = \{(x, y) \in [a^*, b^*] \times \mathbb{R} : H_-(x, y) = g_-(b^*)\}$. For any admissible trajectory outside $(k, k)$, $s_n - t_n \to T_+^* > 0$ and $t_{n+1} - s_n \to T_-^* > 0$ imply $t_n, s_n \to \infty$. Passing to an upper-leg or lower-leg subsequence of any $u_j \to \infty$ and using continuity of $H_\pm, g_\pm$ on $[a^*, b^*] \subset (0, 1)$ gives $\omega(x, y) \subseteq \Gamma$. Conversely, $(t_n)$ and $(s_n)$ hit $(a^*, a^*)$ and $(b^*, b^*)$, and for any interior point $(\bar{x}, \bar{y}) \in \Gamma_\pm$ with $\bar{x} \in (a^*, b^*)$, IVT on $x$ yields crossing times $u_n \to \infty$ with $x(u_n) = \bar{x}$ and $y(u_n) - \bar{y} = H_\pm(x(u_n), y(u_n)) - H_\pm(\bar{x}, \bar{y}) \to 0$, giving $\Gamma \subseteq \omega(x, y)$. Finally, any cycle $\Gamma'$ visits some point $\neq (k, k)$; time-shifting to that instant produces an admissible trajectory whose $\omega$-limit set equals its compact periodic image $\Gamma'$, forcing $\Gamma' = \Gamma$.
+
+## Exact Lean theorem statement
+
+Verified in Lean `4.36.0` (dual `leanchecker` kernel replay, standard axioms `[propext, Classical.choice, Quot.sound]` only) in [Solution.lean](lean/Solution.lean):
+
+```lean
+theorem fe277_main {s r k : ℝ} (hs : 0 < s) (hr : 0 < r) (hk0 : 0 < k) (hk1 : k < 1) :
+    ∃! Γ : Set (ℝ × ℝ),
+      IsCycle s r k Γ ∧
+      ∀ sol : ℝ → ℝ × ℝ, Admissible s r k sol → sol 0 ≠ (k, k) → omegaLimit sol = Γ
+```
+
+Here `Admissible` encodes integral-represented local absolute continuity on every $[0, T]$ with $(x(0), y(0)) \in [0, 1] \times \mathbb{R}$ and a.e. laws $y' = (r/s)(x - k)$ and `BestResponseIncl` (with no selection at $x = y$), `IsCycle` is the set image on $[0, \infty)$ of a nonconstant positive-period admissible solution, and `omegaLimit` is the set of sequential limits along $t_j \to \infty$.
+
+[Summary](summary.md) · [Exercise](exercise.md) · [Lean proof](lean/Solution.lean) · [Prior work](review/prior.md) · [Scope review](review/scope.md) · [Decision](review/decision.md) · Human technical review pending

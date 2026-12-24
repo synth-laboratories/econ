@@ -30,6 +30,10 @@ Muller et al. (2022, arXiv:2208.10138, §5.1) proved O(N^(-1/2)) for finitely su
 
 Arieli, Babichenko, Müller, Pourbabaee, and Tamuz (Theoretical Economics, 2025, §3, note 5) characterized efficiency for unequal tail exponents and left equal tail exponents open; Rosenberg and Vieille (2019) resolved the well-specified case F = G. [Sources and comparison](solutions/FE265/v1/review/prior.md) · [Review decision](solutions/FE265/v1/review/decision.md)
 
+## FE277 · Unique coordination cycle under best-response dynamics
+
+Loginov (IJGT 2022, arXiv:2106.08224, Prop. 1, pp. 14–16) proved each non-steady trajectory approaches a cycle and conjectured in the Conclusion (pp. 27–28) that all trajectories share one unique limit cycle. [Sources and comparison](solutions/FE277/v1/review/prior.md) · [Review decision](solutions/FE277/v1/review/decision.md)
+
 ## FE279 · Can prior invariance coexist with other sequential information costs?
 
 Bloedel and Zhong (Nov 2025, §5.3 & Theorem 5(iii)) show M satisfies prior invariance and dynamic consistency and leave open whether other full-domain costs exist. [Sources and comparison](solutions/FE279/v1/review/prior.md) · [Review decision](solutions/FE279/v1/review/decision.md)

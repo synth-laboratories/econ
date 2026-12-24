@@ -6,6 +6,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 
 | Question | Result | Lean | Human technical review |
 | --- | --- | --- | --- |
+| [FE277 · Unique coordination cycle under best-response dynamics](solutions/FE277/v1/) | Yes. Every non-steady trajectory approaches one unique periodic cycle. [Loginov proved convergence to some cycle and conjectured uniqueness](solutions/FE277/v1/review/prior.md). | [Replayed](solutions/FE277/v1/lean/Solution.lean) | Pending |
 | [FE265 · Equal tail exponents and social learning efficiency](solutions/FE265/v1/) | Yes. Equal tail exponents admit both efficient and inefficient learning. [Arieli, Babichenko, Müller, Pourbabaee and Tamuz solved unequal tail exponents](solutions/FE265/v1/review/prior.md). | [Replayed](solutions/FE265/v1/lean/Solution.lean) | Pending |
 | [FE257 · Finite-player error rate for correlated equilibria](solutions/FE257/v1/) | No. Finite-player error is uniformly O(N^(-1/2)) across all devices. [Muller et al. proved O(N^(-1/2)) for finite support and O(N^(-1/4)) generally](solutions/FE257/v1/review/prior.md). | [Replayed](solutions/FE257/v1/lean/Solution.lean) | Pending |
 | [FE279 · Can prior invariance coexist with other sequential information costs?](solutions/FE279/v1/) | Yes. Face-scaled costs C_λ work for every |Θ| ≥ 3. [Bloedel and Zhong characterized M on restricted classes and left the full domain open](solutions/FE279/v1/review/prior.md). | [Replayed](solutions/FE279/v1/lean/Solution.lean) | Pending |
@@ -78,6 +79,7 @@ Each directory contains a short explanation, manuscript, formalization, review a
 
 ## Original questions
 
+- FE277 · [George Loginov, *Cyclical behavior of evolutionary dynamics in coordination games with changing payoffs*](https://arxiv.org/pdf/2106.08224#page=28), Conclusion conjecture, pp. 27–28.
 - FE265 · [Itai Arieli, Yakov Babichenko, Stephan Müller, Farzad Pourbabaee and Omer Tamuz, *The Hazards and Benefits of Condescension in Social Learning*](https://www.econstor.eu/bitstream/10419/320280/1/192052424X.pdf#page=8), §3, p. 33 (after Theorem 1) and note 5.
 - FE257 · [Paul Muller, Romuald Elie, Mark Rowland, Mathieu Laurière, Julien Perolat, Sarah Perrin, Matthieu Geist, Georgios Piliouras, Olivier Pietquin and Karl Tuyls, *Learning Correlated Equilibria in Mean-Field Games*](https://arxiv.org/pdf/2208.10138#page=32), §5.1, Theorems 24–25, pp. 31–32.
 - FE279 · [Alexander W. Bloedel and Weijie Zhong, *The Cost of Optimally Acquired Information*](https://arxiv.org/pdf/2511.05466v1#page=37), §5.3, p. 37, footnote 56.
