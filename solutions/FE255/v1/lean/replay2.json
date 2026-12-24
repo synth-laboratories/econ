@@ -1,0 +1,14 @@
+{
+  "lean_version": "4.36.0",
+  "source": "/Users/joshuapurtell/GitHub/FrontierEcon/jobs/lean-wave1/FE255/Solution.lean",
+  "source_sha256": "398181bee04a9c91439335e162f919a7f019840e622618e39341a4966e209724",
+  "olean_sha256": "88c42fb35b8894919a05f92e9dbae49958a507d4a174d3cd323984d31c12fb2f",
+  "axioms": [
+    "propext, Classical.choice, Quot.sound",
+    "propext, Classical.choice, Quot.sound"
+  ],
+  "compile_seconds": 19.89,
+  "replay_passed": true,
+  "replay_seconds": 5.73,
+  "verified_at": "2026-12-24T05:29:45Z"
+}

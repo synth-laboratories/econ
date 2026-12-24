@@ -6,6 +6,10 @@ Updated 23 December 2026. These notes supplement the original dated submissions.
 
 Voudouris (2026) proves 5/4 is optimal among rank lotteries and establishes a 9/8 general lower bound, leaving the (9/8, 5/4) gap open for arbitrary universally strategyproof randomized rules. [Sources and comparison](solutions/FE241/v1/review/prior.md) · [Review decision](solutions/FE241/v1/review/decision.md)
 
+## FE255 · Fair persuasion with correlated signals
+
+Bai, Munagala, Shen, and Zhu (FORC 2026, §5) prove an O(K)-approximation under independent signals and leave the correlated-signals simultaneous guarantee open. [Sources and comparison](solutions/FE255/v1/review/prior.md) · [Review decision](solutions/FE255/v1/review/decision.md)
+
 ## FE229 · Region B with unrestricted market access
 
 Elliott, Galeotti, Koh and Li already restrict profit at zero consumer surplus and characterize a market where the intermediary may also limit access. The present criterion keeps every firm available and the market fixed. [Sources and comparison](solutions/FE229/v1/review/prior.md) · [Review decision](solutions/FE229/v1/review/decision.md)
