@@ -6,6 +6,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 
 | Question | Result | Lean | Human technical review |
 | --- | --- | --- | --- |
+| [FE257 · Finite-player error rate for correlated equilibria](solutions/FE257/v1/) | No. Finite-player error is uniformly O(N^(-1/2)) across all devices. [Muller et al. proved O(N^(-1/2)) for finite support and O(N^(-1/4)) generally](solutions/FE257/v1/review/prior.md). | [Replayed](solutions/FE257/v1/lean/Solution.lean) | Pending |
 | [FE279 · Can prior invariance coexist with other sequential information costs?](solutions/FE279/v1/) | Yes. Face-scaled costs C_λ work for every |Θ| ≥ 3. [Bloedel and Zhong characterized M on restricted classes and left the full domain open](solutions/FE279/v1/review/prior.md). | [Replayed](solutions/FE279/v1/lean/Solution.lean) | Pending |
 | [FE275 · Which memory rules sustain cooperation under implementation errors?](solutions/FE275/v1/) | No. Nonlinear coboundary partners exist for every n ≥ 3. [Glynatsi, Akin, Nowak and Hilbe asked whether all reactive-n partners are affine](solutions/FE275/v1/review/prior.md). | [Replayed](solutions/FE275/v1/lean/Solution.lean) | Pending |
 | [FE274 · Optimal local tolls and load balancing on identical machines](solutions/FE274/v1/) | Yes. P_d equals Q_d for every degree d ≥ 2. [Paccagnan, Chandan, Ferguson and Marden conjectured equality for all d ≥ 2](solutions/FE274/v1/review/prior.md). | [Replayed](solutions/FE274/v1/lean/Solution.lean) | Pending |
@@ -76,6 +77,7 @@ Each directory contains a short explanation, manuscript, formalization, review a
 
 ## Original questions
 
+- FE257 · [Paul Muller, Romuald Elie, Mark Rowland, Mathieu Laurière, Julien Perolat, Sarah Perrin, Matthieu Geist, Georgios Piliouras, Olivier Pietquin and Karl Tuyls, *Learning Correlated Equilibria in Mean-Field Games*](https://arxiv.org/pdf/2208.10138#page=32), §5.1, Theorems 24–25, pp. 31–32.
 - FE279 · [Alexander W. Bloedel and Weijie Zhong, *The Cost of Optimally Acquired Information*](https://arxiv.org/pdf/2511.05466v1#page=37), §5.3, p. 37, footnote 56.
 - FE275 · [Nikoleta E. Glynatsi, Ethan Akin, Martin A. Nowak and Christian Hilbe, *Conditional cooperation with longer memory*](https://pure.mpg.de/rest/items/item_3628530_4/component/file_3628531/content#page=17), SI pp. 15–17, Remark 1(ii), Eq. (52).
 - FE274 · [Dario Paccagnan, Rahul Chandan, Bryce L. Ferguson and Jason R. Marden, *Optimal Taxes in Atomic Congestion Games*](https://arxiv.org/pdf/1911.09806#page=22), §7, first conjecture.

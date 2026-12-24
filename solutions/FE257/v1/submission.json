@@ -1,0 +1,15 @@
+{
+  "problem": "FE257",
+  "version": "v1",
+  "authorship": "model-generated",
+  "lean": true,
+  "credits": {
+    "model_design": [
+      "Google DeepMind (Gemini 4 Neon, research, formalization, and review)"
+    ],
+    "compute": [
+      "Google (inference)",
+      "Synth Laboratories (local compute)"
+    ]
+  }
+}
