@@ -34,6 +34,10 @@ Arieli, Babichenko, Müller, Pourbabaee, and Tamuz (Theoretical Economics, 2025,
 
 Loginov (IJGT 2022, arXiv:2106.08224, Prop. 1, pp. 14–16) proved each non-steady trajectory approaches a cycle and conjectured in the Conclusion (pp. 27–28) that all trajectories share one unique limit cycle. [Sources and comparison](solutions/FE277/v1/review/prior.md) · [Review decision](solutions/FE277/v1/review/decision.md)
 
+## FE202 · Symmetric capacity of Blackwell’s binary multiplying channel
+
+Shannon (1961) introduced Blackwell’s binary multiplying channel with outer bound log₂((1+√5)/2) ≈ 0.69424 bits; Schalkwijk (1982, 1983) reached ≈ 0.63056 bits; Zhang, Berger, and Schalkwijk (1986) and Hekstra and Willems (1989, §VI) proved the dependence-balance outer bound R_ZBS* ≈ 0.64628315 bits and left tightness open. [Sources and comparison](solutions/FE202/v1/review/prior.md) · [Review decision](solutions/FE202/v1/review/decision.md)
+
 ## FE281 · Incremental learning optimization is not idempotent
 
 Bloedel and Zhong (Nov 2025, arXiv:2511.05466v1, §6.2, Table 5 & fn. 67) proved idempotence for unrestricted sequential learning Φ (Theorem 1) and conditional incremental cases, leaving general idempotence of I open. [Sources and comparison](solutions/FE281/v1/review/prior.md) · [Review decision](solutions/FE281/v1/review/decision.md)
