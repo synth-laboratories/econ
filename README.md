@@ -6,6 +6,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 
 | Question | Result | Lean | Human technical review |
 | --- | --- | --- | --- |
+| [FE241 · Optimal truthful unit-interval covering for four agents](solutions/FE241/v1/) | The exact infimum is 5/4, attained by two order statistics. [Voudouris previously established 5/4 for rank lotteries and 9/8 generally](solutions/FE241/v1/review/prior.md). | [Replayed](solutions/FE241/v1/lean/Solution.lean) | Pending |
 | [FE229 · Region B with unrestricted market access](solutions/FE229/v1/) | Exact implementation holds precisely when every finite test passes. [Elliott, Galeotti, Koh and Li treat restricted access](solutions/FE229/v1/review/prior.md). | [Replayed](solutions/FE229/v1/lean/Solution.lean) | Pending |
 | [FE233 · Sharp polarization under an asymmetric prior](solutions/FE233/v1/) | Calibrated grids give an exact series and an attaining experiment. [Earlier partial solution claim by Kravchenko with Burdzy and Pitman’s mixing argument](solutions/FE233/v1/review/prior.md). | [Replayed](solutions/FE233/v1/lean/Solution.lean) | Pending |
 | [FE244 · Terminal feedback with a farsighted receiver](solutions/FE244/v1/) | Yes. Recommending the receiver’s best alternative limits both losses. [Bacchiocchi and coauthors previously proved these rates for myopic receivers](solutions/FE244/v1/review/prior.md). | [Replayed](solutions/FE244/v1/lean/Solution.lean) | Pending |
@@ -70,6 +71,7 @@ Each directory contains a short explanation, manuscript, formalization, review a
 
 ## Original questions
 
+- FE241 · [Alexandros A. Voudouris, *Optimal Rank Lotteries for Truthful Unit-Interval Covering*](https://arxiv.org/pdf/2608.24193v2#page=12), §6, pp. 9 and 12.
 - FE229 · [Matthew Elliott, Andrea Galeotti, Andrew Koh and Wenhao Li, *Market Segmentation Through Information*](https://www.janeway.econ.cam.ac.uk/working-paper-pdfs/jiwp2114.pdf#page=19), 5 October 2025 revision, §4.4.
 - FE233 · [Krzysztof Burdzy and Jim Pitman, *Bounds on the probability of radically different opinions*](https://arxiv.org/pdf/1903.07773v1#page=10), Problem 5.3, pp. 10–11, fixed-prior powers. [Itai Arieli and Yakov Babichenko, §4, footnote 4](https://arxiv.org/pdf/2202.01846v1#page=13) pose the high-power version.
 - FE244 · [Martino Bernasconi, Matteo Castiglioni, Alberto Marchesi, Nicola Gatti and Francesco Trovò, *Sequential Information Design: Learning to Persuade in the Dark*](https://arxiv.org/pdf/2209.03927#page=9), September 2022 preprint, §7 after Theorem 6.

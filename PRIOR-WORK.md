@@ -2,6 +2,10 @@
 
 Updated 23 December 2026. These notes supplement the original dated submissions. Each Lean file, execution record and original submission time remains unchanged. The links support attribution. Independent technical review is pending.
 
+## FE241 · Optimal truthful unit-interval covering for four agents
+
+Voudouris (2026) proves 5/4 is optimal among rank lotteries and establishes a 9/8 general lower bound, leaving the (9/8, 5/4) gap open for arbitrary universally strategyproof randomized rules. [Sources and comparison](solutions/FE241/v1/review/prior.md) · [Review decision](solutions/FE241/v1/review/decision.md)
+
 ## FE229 · Region B with unrestricted market access
 
 Elliott, Galeotti, Koh and Li already restrict profit at zero consumer surplus and characterize a market where the intermediary may also limit access. The present criterion keeps every firm available and the market fixed. [Sources and comparison](solutions/FE229/v1/review/prior.md) · [Review decision](solutions/FE229/v1/review/decision.md)
