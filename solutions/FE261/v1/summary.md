@@ -1,0 +1,18 @@
+# Mapping `Solution.lean` to `specs/261.md`
+
+`Solution.lean` (929 lines, Lean `4.36.0`, `source_sha256` `6edcd23bf74dd39c9553fcc712106c2a7cbb6b910698b7ac72c52ff273e1417d`) formalizes the specification in `specs/261.md` and proves its negation, `FE261.fe261_disproof : ¬ FE261Statement`, using standard axioms `[propext, Classical.choice, Quot.sound]` only.
+
+| `specs/261.md` requirement | `Solution.lean` declaration(s) | Notes and fidelity guards |
+| --- | --- | --- |
+| Action space $\Omega = [0,1]$, type space $I = [0,1]$ | `Ω`, `I` (L34–38) | `Set.Icc (0 : ℝ) 1` with subspace metric and Borel $\sigma$-algebra (`Subtype.instMeasurableSpace`). |
+| Total variation norm $\sup_{|f|\le 1} |\int f\,d\nu|$ | `signedIntegral`, `tvNorm` (L42–48, L108–143), `tvNorm_eq_totalVariation_real` | Hahn–Jordan integral `∫ f dν⁺ - ∫ f dν⁻`; proved equal to `ν.totalVariation.real Set.univ` (no $1/2$ factor). Nonempty and bounded above, so `Real.sSup` is never junk-valued. |
+| Family norm $\sup_{y\in I}\|m_y\|_{\mathrm{TV}}$ and ball $\le 2$ | `SignedFamily`, `familyNorm`, `FamilyBall` (L214–237), `bddAbove_sub_of_familyBall` | `FamilyBall` explicitly carries `BddAbove (Set.range (tvNorm ∘ m)) ∧ familyNorm m ≤ 2`, preventing junk `Real.sSup = 0` on unbounded families and keeping `familyNorm (m₁.1 - m₂.1)` in $[0,4]$. |
+| TV-continuous probability profile | `Profile`, `toFamilyBall` (L243–267) | Assigns each $y \in I$ a Borel probability measure `meas y`, continuous in `tvNorm` (`tvCont`), embedded into `FamilyBall` (norm $\le 1 \le 2$). The disproof does not use `m.tvCont`. |
+| Fixed admissible primitives $(\mu^0, U, M)$, modulus, Lipschitz constant, no monotonicity in $m$ | `AdmissiblePrimitives` (L270–284) | Fixes `(μ0, M, U, ω, L)` independently of `δ`, with `0 < M`, `0 ≤ U ≤ M` on all of `Ω × I × FamilyBall`, continuous monotone `ω` with `ω 0 = 0`, and `L ≥ 0`. Product metric is $\ell_\infty$, which is conservative for a disproof; $U = x$ satisfies it under $\ell_\infty$, $\ell_2$, and $\ell_1$. |
+| Average payoff $A_y = \int \Phi(z,y)\,m_y(dz)$ | `avgPayoff` (L287–288) | Integrand is always integrable because $\Phi$ is continuous on compact $\Omega$ and `m.meas y` is a probability measure. |
+| Literal density equation (no singular component) and Bellman equation | `IsSolution` (L291–304) | Requires `Continuous Φ`, `0 ≤ Φ p ≤ P.M`, `∀ᵐ x ∂(P.μ0.meas y), 0 < δ - Φ (x,y) + avgPayoff m Φ y`, `Integrable` density, exact equality `(m.meas y).real E = ∫ x in E, δ / (δ - Φ (x,y) + avgPayoff m Φ y) ∂(P.μ0.meas y)` for every Borel `E`, and pointwise Bellman equality with `max (Φ (z,y) - Φ (x,y)) 0 ^ 2`. |
+| Small-discount existence question | `FE261Statement` (L307–309) | `∀ P : AdmissiblePrimitives, ∃ δ₀ > 0, ∀ 0 < δ < δ₀, ∃ m Φ, IsSolution P δ m Φ`, matching the exact quantifier order of `specs/261.md`. |
+| General condensation obstruction | Theorem at L414–572 | Guards explicitly with `μ⁰_y({η = 0}) = 0` against Lean's `0⁻¹ = 0` convention; derives $\delta > 1/(2K_y(m))$ whenever $x^* \in \operatorname{supp}(\mu^0_y)$ and $K_y(m) < \infty$. |
+| Smooth counterexample and disproof | `counterexamplePrimitives` (L737–754), `μ0Base`, `pointwise_density_bound`, `counterexample_no_solution`, `FE261.fe261_disproof` (L840–926) | Constructs $M = 1$, $\mu^0_y(dx) = 2(1-x)\,dx$ (proved probability measure, TV-continuous, `1 ∈ supp(μ0Base)`), $U(x,y,m) = x$; proves no solution for $\delta \in (0, 1/4]$ via the exact FTC rational certificate $I(1/4) = 19/24 < 1$; concludes `¬ FE261Statement` using `δ = min (δ₀ / 2) (1 / 4)`. |
+
+Independent scope audit (`scope-review.md`) returned `ACCEPT`. Both Lean `4.36.0` kernel replays (`replay.json`, `replay2.json`) passed with identical source and olean hashes.

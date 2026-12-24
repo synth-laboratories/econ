@@ -6,6 +6,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 
 | Question | Result | Lean | Human technical review |
 | --- | --- | --- | --- |
+| [FE261 · Existence in heterogeneous evolutionary games at small discounts](solutions/FE261/v1/) | No. Smooth primitives fail below δ ≈ 0.341 via condensation. [Yoshioka, Tsujimura and Tanaka proved existence at large discounts](solutions/FE261/v1/review/prior.md). | [Replayed](solutions/FE261/v1/lean/Solution.lean) | Pending |
 | [FE255 · Fair persuasion with correlated signals](solutions/FE255/v1/) | No. A star bottleneck forces the ratio below 46/(7M). [Bai, Munagala, Shen and Zhu proved the independent-signal guarantee](solutions/FE255/v1/review/prior.md). | [Replayed](solutions/FE255/v1/lean/Solution.lean) | Pending |
 | [FE241 · Optimal truthful unit-interval covering for four agents](solutions/FE241/v1/) | The exact infimum is 5/4, attained by two order statistics. [Voudouris previously established 5/4 for rank lotteries and 9/8 generally](solutions/FE241/v1/review/prior.md). | [Replayed](solutions/FE241/v1/lean/Solution.lean) | Pending |
 | [FE229 · Region B with unrestricted market access](solutions/FE229/v1/) | Exact implementation holds precisely when every finite test passes. [Elliott, Galeotti, Koh and Li treat restricted access](solutions/FE229/v1/review/prior.md). | [Replayed](solutions/FE229/v1/lean/Solution.lean) | Pending |
@@ -72,6 +73,7 @@ Each directory contains a short explanation, manuscript, formalization, review a
 
 ## Original questions
 
+- FE261 · [Hidekazu Yoshioka, Motoh Tsujimura and Yuta Tanaka, *Mean Field Games with Heterogeneous Agents and Stationary Equilibria*](https://arxiv.org/pdf/2506.02644#page=29), §5, p. 29, equation (24).
 - FE255 · [Yanhan Bai, Kamesh Munagala, Yiheng Shen and Kangning Zhu, *Fair Persuasion*](https://arxiv.org/pdf/2511.08538#page=20), §5 / Theorem 4.9, p. 20.
 - FE241 · [Alexandros A. Voudouris, *Optimal Rank Lotteries for Truthful Unit-Interval Covering*](https://arxiv.org/pdf/2608.24193v2#page=12), §6, pp. 9 and 12.
 - FE229 · [Matthew Elliott, Andrea Galeotti, Andrew Koh and Wenhao Li, *Market Segmentation Through Information*](https://www.janeway.econ.cam.ac.uk/working-paper-pdfs/jiwp2114.pdf#page=19), 5 October 2025 revision, §4.4.

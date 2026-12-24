@@ -10,6 +10,10 @@ Voudouris (2026) proves 5/4 is optimal among rank lotteries and establishes a 9/
 
 Bai, Munagala, Shen, and Zhu (FORC 2026, §5) prove an O(K)-approximation under independent signals and leave the correlated-signals simultaneous guarantee open. [Sources and comparison](solutions/FE255/v1/review/prior.md) · [Review decision](solutions/FE255/v1/review/decision.md)
 
+## FE261 · Existence in heterogeneous evolutionary games at small discounts
+
+Yoshioka, Tsujimura, and Tanaka (2025/2026, §5) prove stationary existence at sufficiently large discounts and leave existence at small discounts open. [Sources and comparison](solutions/FE261/v1/review/prior.md) · [Review decision](solutions/FE261/v1/review/decision.md)
+
 ## FE229 · Region B with unrestricted market access
 
 Elliott, Galeotti, Koh and Li already restrict profit at zero consumer surplus and characterize a market where the intermediary may also limit access. The present criterion keeps every firm available and the market fixed. [Sources and comparison](solutions/FE229/v1/review/prior.md) · [Review decision](solutions/FE229/v1/review/decision.md)

@@ -56,6 +56,7 @@ Each source passed Lean 4.36.0 and kernel replay twice, once during the recorded
 
 - [FE241](solutions/FE241/v1/lean/replay.json) · `740ed14818f03c5f09a6d693df0fdd34bbd96c18590b1ebf865990fa7cb044e3` · [Statement review](solutions/FE241/v1/review/scope.md)
 - [FE255](solutions/FE255/v1/lean/replay.json) · `398181bee04a9c91439335e162f919a7f019840e622618e39341a4966e209724` · [Statement review](solutions/FE255/v1/review/scope.md)
+- [FE261](solutions/FE261/v1/lean/replay.json) · `6edcd23bf74dd39c9553fcc712106c2a7cbb6b910698b7ac72c52ff273e1417d` · [Statement review](solutions/FE261/v1/review/scope.md)
 - [FE229](solutions/FE229/v1/lean/replay.json) · `3935defc06ccf9d0dd63f834bae4d6733569116f1ecf84414433e3a8f43e18de` · [Trace and replay](solutions/FE229/v1/traces/README.md)
 - [FE233](solutions/FE233/v1/lean/replay.json) · `148e43d199cd635cf1c0d723499ea63d79280b897276e5dbcc708cbaf953a006` · [Trace and replay](solutions/FE233/v1/traces/README.md)
 - [FE244](solutions/FE244/v1/lean/replay.json) · `8c4cf1096f3dc47b82d98fc3289019cd73c1101cf4d106ee16ba187be3d0cafe` · [Trace and replay](solutions/FE244/v1/traces/README.md)
