@@ -6,6 +6,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 
 | Question | Result | Lean | Human technical review |
 | --- | --- | --- | --- |
+| [FE285 · Approximating costly two-sided matching](solutions/FE285/v1/) | No. APX-hard; no PTAS unless NP = RP. [Bowers and Waggoner proved a constant-factor approximation and asked for PTAS vs APX-hardness](solutions/FE285/v1/review/prior.md). | [Replayed](solutions/FE285/v1/lean/Solution.lean) | Pending |
 | [FE284 · Approximating Pandora's Box with optional inspection](solutions/FE284/v1/) | No. Strongly NP-hard; no FPTAS unless NP = RP. [Fu, Li, and Liu proved weak NP-hardness and a PTAS](solutions/FE284/v1/review/prior.md). | [Replayed](solutions/FE284/v1/lean/Solution.lean) | Pending |
 | [FE202 · Symmetric capacity of Blackwell’s binary multiplying channel](solutions/FE202/v1/) | Strictly smaller: symmetric capacity is at most 0.63914 bits. [Zhang–Berger–Schalkwijk (1986) and Hekstra–Willems (1989) gave the 0.646283-bit outer bound](solutions/FE202/v1/review/prior.md). | [Replayed](solutions/FE202/v1/lean/Solution.lean) | Pending |
 | [FE281 · Incremental learning optimization is not idempotent](solutions/FE281/v1/) | No: optimizing incremental learning twice can strictly raise cost. [Bloedel and Zhong proved idempotence for unrestricted Φ and conditional cases](solutions/FE281/v1/review/prior.md). | [Replayed](solutions/FE281/v1/lean/Solution.lean) | Pending |
@@ -82,6 +83,7 @@ Each directory contains a short explanation, manuscript, formalization, review a
 
 ## Original questions
 
+- FE285 · [Robin Bowers and Bo Waggoner, *Matching with Nested and Bundled Pandora Boxes*](https://arxiv.org/pdf/2406.08711v2#page=20), arXiv:2406.08711v2, §6.1 Open Problem 1, p. 20.
 - FE284 · [Hu Fu, Jiawei Li and Daogao Liu, *Pandora Box Problem with Nonobligatory Inspection: Hardness and Approximation Scheme*](https://arxiv.org/pdf/2207.09545v2#page=14), STOC 2023 / arXiv:2207.09545v2, §5, p. 14.
 - FE202 · [Andries P. Hekstra and Frans M. J. Willems, *Dependence balance bounds for single-output two-way channels*](https://doi.org/10.1109/18.42175), IEEE Trans. Inf. Theory 35(1), 1989, §VI, pp. 44–53.
 - FE281 · [Alexander W. Bloedel and Weijie Zhong, *The Cost of Optimally Acquired Information*](https://arxiv.org/pdf/2511.05466v1#page=42), §6.2, Table 5 and footnote 67, p. 42.

@@ -42,6 +42,10 @@ Shannon (1961) introduced Blackwell’s binary multiplying channel with outer bo
 
 Fu, Li, and Liu (STOC 2023 / arXiv:2207.09545v2) proved weak NP-hardness and a PTAS for Pandora's Box with nonobligatory inspection and left the existence of an FPTAS open in §5 (p. 14); Beyhaghi and Cai (STOC 2023) independently gave a PTAS. [Sources and comparison](solutions/FE284/v1/review/prior.md) · [Review decision](solutions/FE284/v1/review/decision.md)
 
+## FE285 · Approximating costly two-sided matching
+
+Bowers and Waggoner (Nov 2024, arXiv:2406.08711v2, §6.1 Open Problem 1, p. 20) proved a constant-factor approximation for Pandora's Matching Problem and asked whether it admits a PTAS or is APX-hard. [Sources and comparison](solutions/FE285/v1/review/prior.md) · [Review decision](solutions/FE285/v1/review/decision.md)
+
 ## FE281 · Incremental learning optimization is not idempotent
 
 Bloedel and Zhong (Nov 2025, arXiv:2511.05466v1, §6.2, Table 5 & fn. 67) proved idempotence for unrestricted sequential learning Φ (Theorem 1) and conditional incremental cases, leaving general idempotence of I open. [Sources and comparison](solutions/FE281/v1/review/prior.md) · [Review decision](solutions/FE281/v1/review/decision.md)
