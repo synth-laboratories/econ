@@ -22,6 +22,10 @@ Paccagnan, Chandan, Ferguson, and Marden (2019 / ACM TEAC 2021, §7) characteriz
 
 Glynatsi, Akin, Nowak, and Hilbe (PNAS 2024, SI pp. 15–17) derive the affine reactive-n partner family and ask whether every reactive-n partner under implementation errors must have that form. [Sources and comparison](solutions/FE275/v1/review/prior.md) · [Review decision](solutions/FE275/v1/review/decision.md)
 
+## FE279 · Can prior invariance coexist with other sequential information costs?
+
+Bloedel and Zhong (Nov 2025, §5.3 & Theorem 5(iii)) show M satisfies prior invariance and dynamic consistency and leave open whether other full-domain costs exist. [Sources and comparison](solutions/FE279/v1/review/prior.md) · [Review decision](solutions/FE279/v1/review/decision.md)
+
 ## FE229 · Region B with unrestricted market access
 
 Elliott, Galeotti, Koh and Li already restrict profit at zero consumer surplus and characterize a market where the intermediary may also limit access. The present criterion keeps every firm available and the market fixed. [Sources and comparison](solutions/FE229/v1/review/prior.md) · [Review decision](solutions/FE229/v1/review/decision.md)
