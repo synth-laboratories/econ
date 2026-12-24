@@ -38,6 +38,10 @@ Loginov (IJGT 2022, arXiv:2106.08224, Prop. 1, pp. 14–16) proved each non-stea
 
 Shannon (1961) introduced Blackwell’s binary multiplying channel with outer bound log₂((1+√5)/2) ≈ 0.69424 bits; Schalkwijk (1982, 1983) reached ≈ 0.63056 bits; Zhang, Berger, and Schalkwijk (1986) and Hekstra and Willems (1989, §VI) proved the dependence-balance outer bound R_ZBS* ≈ 0.64628315 bits and left tightness open. [Sources and comparison](solutions/FE202/v1/review/prior.md) · [Review decision](solutions/FE202/v1/review/decision.md)
 
+## FE284 · Approximating Pandora's Box with optional inspection
+
+Fu, Li, and Liu (STOC 2023 / arXiv:2207.09545v2) proved weak NP-hardness and a PTAS for Pandora's Box with nonobligatory inspection and left the existence of an FPTAS open in §5 (p. 14); Beyhaghi and Cai (STOC 2023) independently gave a PTAS. [Sources and comparison](solutions/FE284/v1/review/prior.md) · [Review decision](solutions/FE284/v1/review/decision.md)
+
 ## FE281 · Incremental learning optimization is not idempotent
 
 Bloedel and Zhong (Nov 2025, arXiv:2511.05466v1, §6.2, Table 5 & fn. 67) proved idempotence for unrestricted sequential learning Φ (Theorem 1) and conditional incremental cases, leaving general idempotence of I open. [Sources and comparison](solutions/FE281/v1/review/prior.md) · [Review decision](solutions/FE281/v1/review/decision.md)

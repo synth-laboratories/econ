@@ -1,0 +1,35 @@
+# FE284 · Technical Summary: Non-Existence of an FPTAS for Pandora's Box with Optional Inspection
+
+## Verdict
+
+**Disproof.** Exact optimization of Pandora's Box with Optional (Nonobligatory) Inspection (PBNI) is **strongly NP-hard**, and no fully polynomial-time approximation scheme (FPTAS) exists:
+
+1. No (deterministic or randomized) algorithm running in $\mathrm{poly}(L, 1/\varepsilon)$ time can return a (possibly randomized) feasible executable policy with polynomial online work per history attaining expected net payoff at least $(1-\varepsilon)\mathrm{OPT}$, unless $\mathrm{NP} = \mathrm{RP}$ (implying $\mathrm{NP} \subseteq \mathrm{BPP}$ and collapse of the polynomial hierarchy to $\Sigma_2^p$).
+2. No deterministic algorithm running in $\mathrm{poly}(L, 1/\varepsilon)$ time can return a deterministic feasible policy with polynomial online work attaining $\ge (1-\varepsilon)\mathrm{OPT}$, nor compute a rational estimate within $(1\pm\varepsilon)\mathrm{OPT}$, unless $\mathrm{P} = \mathrm{NP}$.
+
+This sharply separates the known PTAS regime (Fu, Li, & Liu 2023; Beyhaghi & Cai 2023) from the FPTAS regime and resolves the open question of Fu, Li, & Liu (STOC 2023 / `arXiv:2207.09545v2`, §5, p. 14).
+
+## Model
+
+An instance $\mathcal{I} = ((X_1, c_1), \dots, (X_N, c_N))$ specifies $N$ independent nonnegative finite-support rational prize distributions $X_i$ (listed explicitly as pairs $(v_{i,j}, p_{i,j}) \in \mathbb{Q}_{\ge 0} \times \mathbb{Q}_{>0}$ with $\sum_j p_{i,j} = 1$) and nonnegative rational inspection costs $c_i \in \mathbb{Q}_{\ge 0}$, all encoded in binary with total bit length $L(\mathcal{I})$. At each history, a non-anticipative adaptive policy may either inspect an unopened box $i \in S$ (paying $c_i$ and observing $X_i$) or stop and select at most one box (opened or unopened), receiving its realized value (or $0$ if none is selected) minus all incurred inspection costs. The single-box selection bound holds on every realization, and $\mathrm{OPT}(\mathcal{I}) := \sup_\pi \mathrm{Val}(\pi)$ maximizes expected net payoff over all feasible adaptive policies.
+
+## Main Theorem
+
+There is a deterministic polynomial-time reduction mapping any CLIQUE instance $(G_0, k)$ ($n_0 = |V(G_0)|$) to a PBNI instance $\mathcal{I} = \mathcal{I}(G_0, k)$ with $N = O(n_0^2)$ boxes, $O(n_0^3)$ support points per box, binary bit length $L(\mathcal{I}) = O(n_0^5 \log n_0)$ (every rational numerator and denominator bounded by $\mathrm{poly}(n_0)$), an explicit accuracy parameter $\varepsilon \in (0, 1)$ with $1/\varepsilon = O(n_0^{39}) = \mathrm{poly}(n_0)$, and a polynomial-time computable rational midpoint $\tau_{\mathrm{mid}}$, such that:
+
+1. **Value gap:** $\mathrm{OPT}(\mathcal{I}) \ge \tau_{\mathrm{mid}} + 4\varepsilon\,\mathrm{OPT}(\mathcal{I})$ if $G_0$ contains a $k$-clique, and $\mathrm{OPT}(\mathcal{I}) \le \tau_{\mathrm{mid}} - 4\varepsilon\,\mathrm{OPT}(\mathcal{I})$ otherwise.
+2. **All-zeros witness extraction:** Every box puts positive mass on $0$, and one box $b^*$ is designated as the backup box. On YES instances, simulating any (possibly randomized) feasible policy $\hat{\pi}$ with $\mathrm{Val}(\hat{\pi}) \ge (1-\varepsilon)\mathrm{OPT}(\mathcal{I})$ once online on the all-zeros realization $\mathbf{0}$ terminates by selecting $b^*$ unopened and leaves a $k'$-clique $R_0$ of unopened vertex boxes in the regularized graph $G$ with probability $> 7/8$ (probability $1$ if $\hat{\pi}$ is deterministic; combined probability $> 7/12$ if a randomized FPTAS algorithm itself succeeds with probability $\ge 2/3$). In the nontrivial regime ($n_0 \ge 4$, $k \ge 3$, $\Delta(G_0) \ge k - 1$), $k' = k$ and $R_0$ projects to a $k$-clique in $G_0$ in $O(k)$ time; trivial YES instances are witnessed in $O(n_0^2)$ preprocessing. On NO instances, acceptance probability is $0$.
+
+## Proof Architecture
+
+1. **Exact PBNI structure (Lemmas 1–3):** Establishes the Weitzman / Kleinberg–Waggoner–Weyl identity $W(S, y) = \mathbb{E}[\max(y, M_S)]$ for obligatory inspection, the exact value decomposition $V(S, y) = \max(V(S, 0), W(S, y))$, and the exact single-step identity $-c_j + \mathbb{E}[W(S', \max(\theta, X_j))] = W(S' \cup \{j\}, \theta) - \mathbb{E}[(\min(X_j, M_{S'}) - \sigma_j)^+]$ for $\theta \in [0, \sigma_j]$.
+2. **Self-contained regularization (Lemma 4):** Reduces $(G_0, k)$ to a $d$-regular simple graph $G$ on $n \le \max(4, 2n_0^2 + 2n_0)$ vertices using two copies of $G_0$ and a bipartite circulant-plus-matching auxiliary gadget whose vertices have independent neighborhoods (hence lie in no triangles).
+3. **Polynomially bounded rational instance (Lemma 5):** Builds $n$ vertex boxes from $2M$ mirrored edge rows $e_1, \dots, e_M, e_M, \dots, e_1$ with weights $w_{j,r} = 2r + \mathbf{1}_{j \in e(r)}$ scaled by $\delta = 1/((2M+1)y^3 n^3)$, equal Weitzman index $\sigma_j = \sigma = 6M+7$, and cost $c_j = \lambda(1 - d_0)$, paired with a single backup box $b^*$ on $\{0, H\}$ ($q = 1/2$, $c_{b^*} = \frac{1}{2}T$, $\sigma_{b^*} = H - T > B > \sigma$).
+4. **Closed-form evaluation and quadratic clique separation (Lemmas 6–8):** Abel summation and Lemma 3 telescoping prove that any two-phase policy inspecting $[n] \setminus R_0$ in any order while observing $0$ has exact order-invariant payoff $W([n+1], 0) + q D_{\mathrm{all}}(m_1 - \lambda/D_{\mathrm{all}} + \Phi(R_0))$. In the $\delta$-expansion of $\Phi(R_0)$, $d$-regularity makes the linear term vertex-independent, row mirroring makes the quadratic index cross-term vertex-independent ($4d(2M+1)$), the tuning constant $A$ completes the square $-\frac{1}{2}\delta^2\alpha_2(S - k)^2$, and $D_\delta$ bounds the degree-$\ge 3$ remainder by $\frac{1}{4}\delta^2$, cleanly isolating $2\delta^2 e(R_0)$.
+5. **Universal policy bound and Markov extraction (Lemmas 9–10):** Proves $V(S, x) = W(S, x)$ for all $x \ge m_1$, bounds every deterministic policy by its trajectory on $\mathbf{0}$ (penalizing failure to select $b^*$ unopened by $> 3/2$), and applies Markov's inequality over the execution random tape to obtain one-sided RP clique extraction.
+
+## Formal & Empirical Verification
+
+- **Lean 4 formalization ([lean/Solution.lean](lean/Solution.lean)):** 5,920 lines of pure finite rational algebra in Lean `4.36.0`, compiling and passing two independent `leanchecker` kernel replays (`replay_passed: true`) with identical hashes (`source_sha256`: `ff94cd4970e4f81a162ecd64c7bd8ed7b9a1e0325c8d2b8814fdce2c9b2cf102`, `olean_sha256`: `3f7e10a30fbdd9546896962ab1834d692e059833d98e2e9275339e080b7ff08a`) and zero escape hatches.
+- **Verified headline declarations (axioms `[propext, Classical.choice, Quot.sound]` only):** `FE284.fe284_disproof`, `FE284.fe284_value_fptas_decides_clique`, `FE284.fe284_det_policy_fptas_decides_clique`, and `FE284.fe284_rand_policy_fptas_rp_decides_clique`.
+- **Reviews:** Independent mathematical & exact-`Fraction` Python audit verdict `verified` / `full` / `novel`; independent Lean fidelity & scope review verdict `ACCEPT` ([review/scope.md](review/scope.md)). Human technical review pending ([review/decision.md](review/decision.md) · [review/prior.md](review/prior.md)).
