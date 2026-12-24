@@ -6,6 +6,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 
 | Question | Result | Lean | Human technical review |
 | --- | --- | --- | --- |
+| [FE274 · Optimal local tolls and load balancing on identical machines](solutions/FE274/v1/) | Yes. P_d equals Q_d for every degree d ≥ 2. [Paccagnan, Chandan, Ferguson and Marden conjectured equality for all d ≥ 2](solutions/FE274/v1/review/prior.md). | [Replayed](solutions/FE274/v1/lean/Solution.lean) | Pending |
 | [FE261 · Existence in heterogeneous evolutionary games at small discounts](solutions/FE261/v1/) | No. Smooth primitives fail below δ ≈ 0.341 via condensation. [Yoshioka, Tsujimura and Tanaka proved existence at large discounts](solutions/FE261/v1/review/prior.md). | [Replayed](solutions/FE261/v1/lean/Solution.lean) | Pending |
 | [FE255 · Fair persuasion with correlated signals](solutions/FE255/v1/) | No. A star bottleneck forces the ratio below 46/(7M). [Bai, Munagala, Shen and Zhu proved the independent-signal guarantee](solutions/FE255/v1/review/prior.md). | [Replayed](solutions/FE255/v1/lean/Solution.lean) | Pending |
 | [FE241 · Optimal truthful unit-interval covering for four agents](solutions/FE241/v1/) | The exact infimum is 5/4, attained by two order statistics. [Voudouris previously established 5/4 for rank lotteries and 9/8 generally](solutions/FE241/v1/review/prior.md). | [Replayed](solutions/FE241/v1/lean/Solution.lean) | Pending |
@@ -73,6 +74,7 @@ Each directory contains a short explanation, manuscript, formalization, review a
 
 ## Original questions
 
+- FE274 · [Dario Paccagnan, Rahul Chandan, Bryce L. Ferguson and Jason R. Marden, *Optimal Taxes in Atomic Congestion Games*](https://arxiv.org/pdf/1911.09806#page=22), §7, first conjecture.
 - FE261 · [Hidekazu Yoshioka, Motoh Tsujimura and Yuta Tanaka, *Mean Field Games with Heterogeneous Agents and Stationary Equilibria*](https://arxiv.org/pdf/2506.02644#page=29), §5, p. 29, equation (24).
 - FE255 · [Yanhan Bai, Kamesh Munagala, Yiheng Shen and Kangning Zhu, *Fair Persuasion*](https://arxiv.org/pdf/2511.08538#page=20), §5 / Theorem 4.9, p. 20.
 - FE241 · [Alexandros A. Voudouris, *Optimal Rank Lotteries for Truthful Unit-Interval Covering*](https://arxiv.org/pdf/2608.24193v2#page=12), §6, pp. 9 and 12.

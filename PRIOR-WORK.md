@@ -14,6 +14,10 @@ Bai, Munagala, Shen, and Zhu (FORC 2026, §5) prove an O(K)-approximation under 
 
 Yoshioka, Tsujimura, and Tanaka (2025/2026, §5) prove stationary existence at sufficiently large discounts and leave existence at small discounts open. [Sources and comparison](solutions/FE261/v1/review/prior.md) · [Review decision](solutions/FE261/v1/review/decision.md)
 
+## FE274 · Optimal local tolls and load balancing on identical machines
+
+Paccagnan, Chandan, Ferguson, and Marden (2019 / ACM TEAC 2021, §7) characterize optimal local taxes via smoothness programs and conjecture P_d = Q_d for every polynomial degree d ≥ 2. [Sources and comparison](solutions/FE274/v1/review/prior.md) · [Review decision](solutions/FE274/v1/review/decision.md)
+
 ## FE229 · Region B with unrestricted market access
 
 Elliott, Galeotti, Koh and Li already restrict profit at zero consumer surplus and characterize a market where the intermediary may also limit access. The present criterion keeps every firm available and the market fixed. [Sources and comparison](solutions/FE229/v1/review/prior.md) · [Review decision](solutions/FE229/v1/review/decision.md)
