@@ -42,6 +42,10 @@ Shannon (1961) introduced Blackwell’s binary multiplying channel with outer bo
 
 Fu, Li, and Liu (STOC 2023 / arXiv:2207.09545v2) proved weak NP-hardness and a PTAS for Pandora's Box with nonobligatory inspection and left the existence of an FPTAS open in §5 (p. 14); Beyhaghi and Cai (STOC 2023) independently gave a PTAS. [Sources and comparison](solutions/FE284/v1/review/prior.md) · [Review decision](solutions/FE284/v1/review/decision.md)
 
+## FE194 · Polynomial oracle complexity for simulating Bayesian agreement
+
+Aumann (1976) proved that common knowledge of posteriors forces agreement, and Geanakoplos and Polemarchakis (1982) proved finite-step convergence on finite state spaces. Aaronson (2004, arXiv:cs/0406061, §4 and §5 third bullet, PDF p. 25; STOC 2005) established O(1/(δε²))-round Bayesian agreement, gave a black-box simulation of the triangular-smoothed §4 conversation using exp(poly(1/ε, 1/δ)) oracle queries uniformly in n, and left open whether poly(1/ε, 1/δ) oracle queries suffice. Subsequent tractable agreement work (including Collina–Goel–Gupta–Roth and related calibration/swap-regret approaches, alongside information-theoretic and scoring-rule perspectives such as Kong–Schoenebeck and Frongillo–Schoenebeck) achieves computational efficiency by replacing exact Bayesian updating rather than simulating the §4 Bayesian transcript. No claim of discovery priority is made. [Sources and comparison](solutions/FE194/v1/review/prior.md) · [Review decision](solutions/FE194/v1/review/decision.md)
+
 ## FE285 · Approximating costly two-sided matching
 
 Bowers and Waggoner (Nov 2024, arXiv:2406.08711v2, §6.1 Open Problem 1, p. 20) proved a constant-factor approximation for Pandora's Matching Problem and asked whether it admits a PTAS or is APX-hard. [Sources and comparison](solutions/FE285/v1/review/prior.md) · [Review decision](solutions/FE285/v1/review/decision.md)
