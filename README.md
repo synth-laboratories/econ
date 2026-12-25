@@ -6,6 +6,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 
 | Question | Result | Lean | Human technical review |
 | --- | --- | --- | --- |
+| [FE326 · Zero value of commitment in general non-normal evidence games](solutions/FE326/v1/) | Complete Three-Regime Trichotomy: unconditional, exact (C_SI), and exact (C_all). [Ben-Porath, Dekel, and Lipman and Hart, Kremer, and Perry characterized normal evidence games](solutions/FE326/v1/review/prior.md). | [Replayed](solutions/FE326/v1/lean/Solution.lean) | Pending |
 | [FE309 · Roberts' theorem on the full monotone combinatorial domain](solutions/FE309/v1/) | No. Mechanism Δ_n refutes global affine maximization with Weak-IIA. [Lavi, Mu'alem, and Nisan proved almost affine maximization and conjectured 'almost' is an artifact](solutions/FE309/v1/review/prior.md). | [Replayed](solutions/FE309/v1/lean/Solution.lean) | Pending |
 | [FE253 · Anecdotes versus statistics in high-dimensional electorates](solutions/FE253/v1/) | Yes. Statistics beat every single anecdote for large k. [Bardhi and Bobkova proved 1D dominance and conjectured fixed-quota high-dimensional dominance](solutions/FE253/v1/review/prior.md). | [Replayed](solutions/FE253/v1/lean/Solution.lean) | Pending |
 | [FE210 · Balanced fair and efficient allocation](solutions/FE210/v1/) | No. Pseudopolynomial balanced EF1+fPO implies PPAD ⊆ P. [Cookson, Shah, and Verma proved existence and asked for pseudopolynomial algorithms](solutions/FE210/v1/review/prior.md). | [Replayed](solutions/FE210/v1/lean/Solution.lean) | Pending |
@@ -88,6 +89,7 @@ Each directory contains a short explanation, manuscript, formalization, review a
 
 ## Original questions
 
+- FE326 · [Elchanan Ben-Porath, Eddie Dekel and Barton L. Lipman, *Mechanisms with Evidence: Commitment and Robustness*](https://doi.org/10.3982/ECTA14991), Econometrica 87(2), 2019, pp. 529–566 (with Hart, Kremer, and Perry, AER 2017, and Sher, GEB 2011).
 - FE309 · [Ron Lavi, Ahuva Mu'alem and Noam Nisan, *Towards a Characterization of Truthful Combinatorial Auctions*](https://doi.org/10.1109/SFCS.2003.1238230), FOCS 2003, pp. 574–583, §1 & §4–5.
 - FE253 · [Arjada Bardhi and Nina Bobkova, *Anecdotes or Statistics?*](https://static1.squarespace.com/static/5a961a34f8370a38a4fc0685/t/6a533fa1fb742f7c1c10bae7/1783840673264/draft_12_forposting.pdf#page=31), 10 July 2026 draft, PDF pp. 30–31, fixed-quota conjecture.
 - FE210 · [Benjamin Cookson, Nisarg Shah and Paritosh Verma, *Fair and Efficient Balanced Allocations for Additive Valuations*](https://arxiv.org/pdf/2608.06325#page=34), 2026 · §6 Open Question 6, fractional constraints in Eq. (1).
