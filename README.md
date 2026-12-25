@@ -6,6 +6,7 @@ Research questions in microeconomic theory, with AI-generated arguments, Lean pr
 
 | Question | Result | Lean | Human technical review |
 | --- | --- | --- | --- |
+| [FE253 · Anecdotes versus statistics in high-dimensional electorates](solutions/FE253/v1/) | Yes. Statistics beat every single anecdote for large k. [Bardhi and Bobkova proved 1D dominance and conjectured fixed-quota high-dimensional dominance](solutions/FE253/v1/review/prior.md). | [Replayed](solutions/FE253/v1/lean/Solution.lean) | Pending |
 | [FE210 · Balanced fair and efficient allocation](solutions/FE210/v1/) | No. Pseudopolynomial balanced EF1+fPO implies PPAD ⊆ P. [Cookson, Shah, and Verma proved existence and asked for pseudopolynomial algorithms](solutions/FE210/v1/review/prior.md). | [Replayed](solutions/FE210/v1/lean/Solution.lean) | Pending |
 | [FE206 · Efficient on-the-fly sampling of optimal persuasion](solutions/FE206/v1/) | No. PP-hard and #P-hard; no polynomial-time exact sampler. [Dughmi and Xu proved #P-hardness of OPT and asked about on-the-fly sampling](solutions/FE206/v1/review/prior.md). | [Replayed](solutions/FE206/v1/lean/Solution.lean) | Pending |
 | [FE194 · Polynomial oracle complexity for simulating Bayesian agreement](solutions/FE194/v1/) | No. Exponential oracle lower bound rules out polynomial simulation. [Aaronson gave an exponential simulator and asked whether polynomial queries suffice](solutions/FE194/v1/review/prior.md). | [Replayed](solutions/FE194/v1/lean/Solution.lean) | Pending |
@@ -86,6 +87,7 @@ Each directory contains a short explanation, manuscript, formalization, review a
 
 ## Original questions
 
+- FE253 · [Arjada Bardhi and Nina Bobkova, *Anecdotes or Statistics?*](https://static1.squarespace.com/static/5a961a34f8370a38a4fc0685/t/6a533fa1fb742f7c1c10bae7/1783840673264/draft_12_forposting.pdf#page=31), 10 July 2026 draft, PDF pp. 30–31, fixed-quota conjecture.
 - FE210 · [Benjamin Cookson, Nisarg Shah and Paritosh Verma, *Fair and Efficient Balanced Allocations for Additive Valuations*](https://arxiv.org/pdf/2608.06325#page=34), 2026 · §6 Open Question 6, fractional constraints in Eq. (1).
 - FE206 · [Shaddin Dughmi and Haifeng Xu, *Algorithmic Bayesian Persuasion*](https://www.haifeng-xu.com/files/abp_siam.pdf#page=4), STOC 2016 / SIAM J. Comput. 2019, §1.3, PDF p. 4 (DOI 10.1137/16M1098334).
 - FE194 · [Scott Aaronson, *The Complexity of Agreement*](https://arxiv.org/pdf/cs/0406061#page=25), 2004 · §5, third bullet, PDF p. 25. Extended abstract at STOC 2005..

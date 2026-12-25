@@ -67,6 +67,7 @@ Each source passed Lean 4.36.0 and kernel replay twice, once during the recorded
 - [FE194](solutions/FE194/v1/lean/replay.json) · `682343defeb9e3de5ee7ece15a925796f58a1acd4913987a6d137e369356afdd` · [Statement review](solutions/FE194/v1/review/scope.md)
 - [FE206](solutions/FE206/v1/lean/replay.json) · `5ef29c1bb14fb4111c8cff7caa838cf9cc0c9766854ea7fe52253452e53c26a6` · [Statement review](solutions/FE206/v1/review/scope.md)
 - [FE210](solutions/FE210/v1/lean/replay.json) · `1ce28b784b739afa5b4c9ced72e03040aca5dbff1e98569a6533ab6840e60003` · [Statement review](solutions/FE210/v1/review/scope.md)
+- [FE253](solutions/FE253/v1/lean/replay.json) · `a3d6a6f42a7e6fb721e53c3fb468b505f61817f80811dcf8f7109a5c3d59f64f` · [Statement review](solutions/FE253/v1/review/scope.md)
 - [FE285](solutions/FE285/v1/lean/replay.json) · `301ed3485ecf37400ac35692290f9d7e40b854e8b0ea787d59626d02f9d5ccfd` · [Statement review](solutions/FE285/v1/review/scope.md)
 - [FE281](solutions/FE281/v1/lean/replay.json) · `9cada5125549794ad29c61cf647d842dda0c6f289426708b290aa1b8f6cdcf81` · [Statement review](solutions/FE281/v1/review/scope.md)
 - [FE279](solutions/FE279/v1/lean/replay.json) · `28e39f38760cc31a2a06ef35a4206a5d8872fb137805509ede68f98c946ad662` · [Statement review](solutions/FE279/v1/review/scope.md)
